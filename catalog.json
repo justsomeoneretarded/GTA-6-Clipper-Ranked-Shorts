@@ -1,17 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T02:18:48Z",
+  "generated_at": "2026-11-28T18:46:06Z",
   "scanned": {
-    "d66f80f00ab35d8f5532": "2026-11-18T12:29:44Z",
-    "4f8b3e763c3765bfbfdf": "2026-11-18T12:29:55Z",
-    "fcda21f1e35b76255518": "2026-11-18T12:30:23Z",
-    "bed55f906e44109ee092": "2026-11-18T12:30:52Z",
-    "62bf1ba046d8a0d02fc2": "2026-11-18T12:31:54Z",
-    "11b30cb83112f4b81468": "2026-11-18T15:13:31Z",
-    "7fe153019fb3f001fe77": "2026-11-18T15:14:33Z",
-    "3f9963268f73d6dd1612": "2026-11-18T15:18:33Z",
-    "fe888526818fcb645030": "2026-11-18T15:19:09Z",
-    "74d77dbf09998b2e211a": "2026-11-18T15:19:24Z",
     "f76549f8abe92e164f33": "2026-11-18T19:46:23Z",
     "d076ebd69cef9d295b7e": "2026-11-18T19:46:41Z",
     "48bc3c4ccaa55173531b": "2026-11-18T19:46:55Z",
@@ -559,6 +549,32 @@
     "82a2f53d7d7efa8f575c": "2026-11-28T00:52:49Z",
     "ca4f6a542283b67848a1": "2026-11-28T00:53:13Z",
     "b248ec78fc0d9f0b3cd2": "2026-11-28T00:53:56Z",
+    "d470cce9105e0e231e8e": "2026-11-28T14:22:48Z",
+    "1d811c10d995d821d786": "2026-11-28T14:22:48Z",
+    "fa1ee85f02eac2767d2c": "2026-11-28T14:22:48Z",
+    "e4c91101efefc265ae30": "2026-11-28T14:23:10Z",
+    "cf9264385aa447d14f0c": "2026-11-28T14:23:10Z",
+    "68d686d509d7edbf225f": "2026-11-28T14:23:10Z",
+    "7493f54ceec5b07a141e": "2026-11-28T14:24:01Z",
+    "918462dc2808ee162302": "2026-11-28T14:24:30Z",
+    "9568df9b1501355cb51f": "2026-11-28T14:24:30Z",
+    "fcf09c632254022d3828": "2026-11-28T14:24:30Z",
+    "c89deae2fa870ed0386d": "2026-11-28T14:24:45Z",
+    "09a1f4b9ae578aa5aed4": "2026-11-28T14:25:34Z",
+    "6cf096ceda1a5c0b136d": "2026-11-28T14:26:23Z",
+    "2d98a2d0c9cef3753c88": "2026-11-28T14:27:12Z",
+    "865e0564d98e676f4f10": "2026-11-28T14:27:52Z",
+    "96f730bb87b406fe63d7": "2026-11-28T14:28:49Z",
+    "56663b2e36b1800d4f73": "2026-11-28T14:29:57Z",
+    "fa821fd615c6b08c7d94": "2026-11-28T14:31:05Z",
+    "cd026573e6933ed37470": "2026-11-28T14:32:00Z",
+    "3b071cd01546daca2882": "2026-11-28T14:32:54Z",
+    "00206668420457e8356d": "2026-11-28T14:33:46Z",
+    "ab69d2e6340001eece1a": "2026-11-28T14:34:39Z",
+    "bbccc1b6a3b055216ac4": "2026-11-28T14:35:34Z",
+    "1a4153c1d6ad2cd57913": "2026-11-28T14:36:12Z",
+    "cc5092ae925008644423": "2026-11-28T14:36:50Z",
+    "dc49d1a8cabef491855e": "2026-11-28T14:37:30Z",
     "bfeb05425a994329bc09": "2026-11-19T06:41:03Z",
     "f88b206f750c0abb3e6e": "2026-11-19T06:44:56Z",
     "6581be64d6ac4603914c": "2026-11-19T06:46:31Z",
@@ -942,7 +958,49 @@
     "5c4223d57bec3abbc657": "2026-11-28T02:14:57Z",
     "e9a5a7c5f326388d2085": "2026-11-28T02:15:26Z",
     "71ea125dd261a788051d": "2026-11-28T02:16:10Z",
-    "cdef1fbe355791ed8d73": "2026-11-28T02:16:33Z"
+    "cdef1fbe355791ed8d73": "2026-11-28T02:16:33Z",
+    "8ea63382e3992bf2df6d": "2026-11-28T18:30:11Z",
+    "427587ffc57269f706ef": "2026-11-28T18:30:11Z",
+    "e061e0eb0e4d93c441b6": "2026-11-28T18:30:11Z",
+    "0d16d026a55cd76e272a": "2026-11-28T18:30:26Z",
+    "f0bf9f2b08a1cbefce01": "2026-11-28T18:30:26Z",
+    "d9fb18aeb2d73234e719": "2026-11-28T18:30:26Z",
+    "75af984988c0716e518f": "2026-11-28T18:31:08Z",
+    "e99d0a28b420a6d0696c": "2026-11-28T18:31:30Z",
+    "a5f7c4dc503d44b0b948": "2026-11-28T18:31:30Z",
+    "a4b74378931b32c6a780": "2026-11-28T18:31:30Z",
+    "d30edadbcb326b271368": "2026-11-28T18:31:54Z",
+    "2ad522f50b895199eafd": "2026-11-28T18:31:54Z",
+    "de873097af780fcdd901": "2026-11-28T18:31:54Z",
+    "41ead235b4bc21566f60": "2026-11-28T18:32:23Z",
+    "98bf2194756eb1926b31": "2026-11-28T18:32:44Z",
+    "024362a806066358721c": "2026-11-28T18:32:44Z",
+    "abd957e326ab59d2b78a": "2026-11-28T18:32:44Z",
+    "6d0d0cd3271b5e79b53f": "2026-11-28T18:33:04Z",
+    "8c49e1f2399abfeacd8e": "2026-11-28T18:33:04Z",
+    "76ac8323981fbb8d0063": "2026-11-28T18:33:04Z",
+    "c3d89e58a02aa2784c91": "2026-11-28T18:33:49Z",
+    "b2411610340f66afd11f": "2026-11-28T18:34:08Z",
+    "dd5ddc6161c08e9843f7": "2026-11-28T18:34:08Z",
+    "230ad9b2112c629cd331": "2026-11-28T18:34:08Z",
+    "717563196bae9ad9bd44": "2026-11-28T18:34:30Z",
+    "2753c9de7f6f5b730ccc": "2026-11-28T18:34:30Z",
+    "4884431e0b7eaa4eb96e": "2026-11-28T18:34:30Z",
+    "76d40c63dab95e21f77b": "2026-11-28T18:35:01Z",
+    "ef59991b5d00015064b6": "2026-11-28T18:35:19Z",
+    "3223c0b4e45e93f30093": "2026-11-28T18:35:19Z",
+    "786dd4a9e78a79936b25": "2026-11-28T18:35:19Z",
+    "82f662e07276f0566894": "2026-11-28T18:35:37Z",
+    "e9ae12cb4b142a06c192": "2026-11-28T18:35:37Z",
+    "bcdca6d6f926ef30f978": "2026-11-28T18:35:37Z",
+    "ad768d8d019cfd65ef54": "2026-11-28T18:36:02Z",
+    "cb1e0eed52db7413298c": "2026-11-28T18:36:20Z",
+    "c8e428df27a0c96f4afe": "2026-11-28T18:36:20Z",
+    "05e1c5db4a344feddc1c": "2026-11-28T18:36:20Z",
+    "800a82e7b4e992224c0a": "2026-11-28T18:36:44Z",
+    "054a2f3d97b6ddba9d0a": "2026-11-28T18:37:27Z",
+    "57992d42d98808885e13": "2026-11-28T18:37:52Z",
+    "a2e1d98dee78d73b2d75": "2026-11-28T18:38:17Z"
   },
   "sources": {
     "twitch-clip:AntsyPolishedKoupreyBibleThump-NHTlUqUqyb4BUNY3": {
@@ -1457,11 +1515,12 @@
       "title": "🔴[DROPS] GTA 6 FULL PLAYTHROUGH (99% DONE)🔴",
       "creator": "ohnePixel",
       "duration": 31710.0,
-      "views": 1248914,
+      "views": 1254124,
       "published": "2026-11-23T13:39:17Z",
       "rights": "unspecified",
       "anchors": [
-        14559.0
+        30912.0,
+        25019.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -1563,14 +1622,10 @@
       "title": "🔴[DROPS] GTA 6 FULL PLAYTHROUGH... *ALMOST DONE*🔴",
       "creator": "ohnePixel",
       "duration": 25110.0,
-      "views": 892317,
+      "views": 895879,
       "published": "2026-11-25T13:36:43Z",
       "rights": "unspecified",
-      "anchors": [
-        11604.0,
-        19991.0,
-        16898.0
-      ],
+      "anchors": [],
       "parent": "",
       "parent_offset": null,
       "recording": false,
@@ -1674,11 +1729,13 @@
       "title": "🔴[DROPS] GTA 6 FULL PLAYTHROUGH *ALMOST DONE*🔴",
       "creator": "ohnePixel",
       "duration": 27670.0,
-      "views": 978033,
+      "views": 988156,
       "published": "2026-11-26T14:00:16Z",
       "rights": "unspecified",
       "anchors": [
-        15380.0
+        1590.0,
+        14450.0,
+        21715.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -1722,6 +1779,24 @@
       "recording": false,
       "recorded": ""
     },
+    "twitch-vod:2941947309": {
+      "key": "twitch-vod:2941947309",
+      "url": "https://www.twitch.tv/videos/2941947309",
+      "platform": "twitch-vod",
+      "title": "🌴DROPS🌴 60 FPS GTA 6! (GTA 6 PS5 PRO) AUTHORING MY FIRST BOOK !book !discord",
+      "creator": "JoblessGarrett",
+      "duration": 44781.0,
+      "views": 32869,
+      "published": "2026-11-27T03:40:48Z",
+      "rights": "unspecified",
+      "anchors": [
+        44271.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
     "twitch-vod:2942196441": {
       "key": "twitch-vod:2942196441",
       "url": "https://www.twitch.tv/videos/2942196441",
@@ -1734,6 +1809,26 @@
       "rights": "unspecified",
       "anchors": [
         3016.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2942412891": {
+      "key": "twitch-vod:2942412891",
+      "url": "https://www.twitch.tv/videos/2942412891",
+      "platform": "twitch-vod",
+      "title": "REACTS FRIDAY INTO GTA 6 JOIN JOIN JOIN",
+      "creator": "Joe_Bartolozzi",
+      "duration": 18560.0,
+      "views": 462887,
+      "published": "2026-11-27T17:58:09Z",
+      "rights": "unspecified",
+      "anchors": [
+        13098.0,
+        12940.0,
+        17944.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -2530,6 +2625,23 @@
       "alternate_cuts": []
     },
     {
+      "id": "b6e8b8714d56640bcc8e",
+      "span": {
+        "source": "twitch-vod:2941947309",
+        "start": 44242.5,
+        "end": 44257.8
+      },
+      "theme": "comedy",
+      "hook": "Lucia reacts immediately to the pyramid scheme boxes with confusion and disbelief.",
+      "setup": "Bailey explains that her boxes of inventory are 'Manifesticks' that need to be sold and that everyone gets stuck sometimes.",
+      "payoff": "Lucia bluntly interrupts with 'Hold on. Is this a cult?' followed by Bailey's denial.",
+      "evidence": "Bailey talks about recruiting and Essentials before Lucia asks if it is a cult.",
+      "score": 90.0,
+      "fingerprint": "757969e7c64e49d9.657169efc64e49d9.757969e7c64d4959",
+      "gta_vi_evidence": "Lucia and Bailey appear as in-game character models during an interactive dialogue sequence.",
+      "alternate_cuts": []
+    },
+    {
       "id": "aad12958afae7dce82bf",
       "span": {
         "source": "twitch-clip:ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji",
@@ -2663,6 +2775,23 @@
       "score": 86.5,
       "fingerprint": "030212020743484c.030212020743484c.030212030743484c",
       "gta_vi_evidence": "The sequence features Lucia in the yoga circle and dialogue referencing Peekhole and sales quotas.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "d14cd8fd770dc4a62258",
+      "span": {
+        "source": "twitch-vod:2942412891",
+        "start": 13101.0,
+        "end": 13117.0
+      },
+      "theme": "mission",
+      "hook": "The character announces heading to the restroom and gets directions around the house.",
+      "setup": "The character walks along the gravel pathway outside the mansion past film lighting equipment.",
+      "payoff": "The character sprints toward the mansion entrance and runs inside as on-screen prompts appear.",
+      "evidence": "The character jogs along the pathway toward the mansion exterior.",
+      "score": 85.75,
+      "fingerprint": "3928440d4d069292.6b37262459592d66.dcf8fefddddfceef",
+      "gta_vi_evidence": "Minimap and text prompt 'Enter the mansion' appear on screen during gameplay.",
       "alternate_cuts": []
     },
     {
@@ -2816,6 +2945,23 @@
       "score": 84.25,
       "fingerprint": "1852d6eca5676367.1c5656ecb7234161.1a5262fc34356e68",
       "gta_vi_evidence": "The UI prompt 'ARROJAR DINERO' is visible in the bottom right corner alongside character models of Jason and Lucia.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "65937e65a3ab3a62cae6",
+      "span": {
+        "source": "twitch-vod:2942412891",
+        "start": 13155.0,
+        "end": 13165.0
+      },
+      "theme": "discovery",
+      "hook": "Character inspects a shelf filled with phallic-shaped trophies.",
+      "setup": "The player examines trophies on display in a room.",
+      "payoff": "The character interacts with one of the trophies, pulling it to test for a secret mechanism.",
+      "evidence": "The character approaches the trophy shelf and attempts to interact with the objects.",
+      "score": 84.0,
+      "fingerprint": "d555509119191999.d555613131393131.67a7478787939313",
+      "gta_vi_evidence": "The character interacts with distinct trophy models on a shelf in a Grand Theft Auto VI interior.",
       "alternate_cuts": []
     },
     {
@@ -3512,6 +3658,23 @@
       "score": 80.5,
       "fingerprint": "1c4d8d8d959338b0.c4849496a6a67298.987466424a2a3a92",
       "gta_vi_evidence": "Confirmed GTA VI protagonist models Jason and Lucia interacting in an apartment.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "767ad6c649459ee172b0",
+      "span": {
+        "source": "twitch-vod:2941175629",
+        "start": 205.0,
+        "end": 223.0
+      },
+      "theme": "mission",
+      "hook": "Jason hurries up the stairs and enters apartment 201.",
+      "setup": "Jason walks through the apartment hallway toward the kitchen.",
+      "payoff": "Jason approaches Lucia by the window and they share a kiss.",
+      "evidence": "Jason walks into apartment 201, finds Lucia standing by the window on her phone, and kisses her.",
+      "score": 80.5,
+      "fingerprint": "060606040c0784c4.5e4f0c4c5ccd0820.cc4d5c7474656666",
+      "gta_vi_evidence": "Jason walks through VC Heights Apartments, enters apartment 201, approaches Lucia, and kisses her.",
       "alternate_cuts": []
     },
     {
