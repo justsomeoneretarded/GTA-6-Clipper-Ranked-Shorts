@@ -1,47 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T21:09:43Z",
+  "generated_at": "2026-12-06T02:33:08Z",
   "scanned": {
-    "8aa6526f3ae7b0fcdb95": "2026-11-26T01:03:49Z",
-    "2861a00b9ee624db0f68": "2026-11-26T01:03:49Z",
-    "504e598ac82321945a82": "2026-11-26T01:03:49Z",
-    "1e9413d1ba06f4fb5536": "2026-11-26T01:04:57Z",
-    "116ffe821db610ef7d8b": "2026-11-26T01:04:57Z",
-    "643bed00fbee23ceed7d": "2026-11-26T01:04:57Z",
-    "b30258ef679353557bff": "2026-11-26T01:05:52Z",
-    "3cbc8ce25440dfbf327d": "2026-11-26T01:06:18Z",
-    "e1ce0b210556d5c2310d": "2026-11-26T01:06:18Z",
-    "81fdb511e46314dc0fe9": "2026-11-26T01:06:18Z",
-    "9ff63bc70152a6262e93": "2026-11-26T01:06:47Z",
-    "3401993fea2f238a21c2": "2026-11-26T01:06:47Z",
-    "247da8cb4597fffea32a": "2026-11-26T01:06:47Z",
-    "fefc52baafedf4ba26e7": "2026-11-26T01:07:34Z",
-    "aa9b59137eb59ce263cb": "2026-11-26T01:08:08Z",
-    "2b9daf3cc08d26293f4b": "2026-11-26T01:08:08Z",
-    "c831d9700a341effef27": "2026-11-26T01:08:08Z",
-    "18878a006cd0854a280a": "2026-11-26T01:08:25Z",
-    "5468a1aa1e568e91576d": "2026-11-26T01:08:25Z",
-    "3bca6b8564ad79654730": "2026-11-26T01:08:25Z",
-    "d3ebb59eb62428c5de35": "2026-11-26T01:08:54Z",
-    "486aa8752000b6c8d228": "2026-11-26T01:09:58Z",
-    "3cef00f577e6ce72563c": "2026-11-26T01:09:58Z",
-    "367892321751980cf880": "2026-11-26T01:09:58Z",
-    "c91eea81a3fb52719e09": "2026-11-26T01:10:21Z",
-    "ffa810539b972c8fc3f3": "2026-11-26T01:10:21Z",
-    "a800de5b9c65f0f3ee5f": "2026-11-26T01:10:21Z",
-    "822fc757becb34a72cb5": "2026-11-26T01:10:53Z",
-    "38bb09916889abfd7eb2": "2026-11-26T01:11:30Z",
-    "d9f2b9a3fb585e0ebf9c": "2026-11-26T01:11:30Z",
-    "be492996ff64bc39f54c": "2026-11-26T01:11:30Z",
-    "459241acc6eaeb8de8bd": "2026-11-26T01:11:51Z",
-    "84e2567f24d97b787819": "2026-11-26T01:11:51Z",
-    "08ed4bcfb69ac6e331bc": "2026-11-26T01:11:51Z",
-    "519abf96edf7d41a4f2f": "2026-11-26T01:13:03Z",
-    "c7f1f8940521499b6e32": "2026-11-26T01:13:14Z",
-    "3dba2ac683530d0bfcfb": "2026-11-26T01:13:45Z",
-    "ef1107adb9f6bf3179ab": "2026-11-26T01:14:50Z",
-    "1df34ca764f1785ef2d6": "2026-11-26T01:15:59Z",
-    "df06f9325b7b83eaee43": "2026-11-26T01:16:57Z",
     "04d3bb02b05b9ea6d53d": "2026-11-26T15:30:16Z",
     "b074328a04dafe64424e": "2026-11-26T15:30:16Z",
     "9d7103c7502d95e4098c": "2026-11-26T15:30:16Z",
@@ -644,6 +604,49 @@
     "7c2929c1c938110f9fc6": "2026-12-05T14:42:39Z",
     "2023d65b13a3cd5ee241": "2026-12-05T14:42:39Z",
     "2645efc7d826dedf6e14": "2026-12-05T14:42:39Z",
+    "bde952641bbbc9ac748a": "2026-12-05T23:21:23Z",
+    "83bcb7d6a4f395f70d94": "2026-12-05T23:21:23Z",
+    "791f84f869805df93bdd": "2026-12-05T23:21:23Z",
+    "4d04d18b5d416d71ba81": "2026-12-05T23:21:44Z",
+    "23be581bf1cfcfbee989": "2026-12-05T23:21:44Z",
+    "3dbce11ce0440f80d3ab": "2026-12-05T23:21:44Z",
+    "26899cd679808f2fe817": "2026-12-05T23:22:15Z",
+    "857817c1049c775fa037": "2026-12-05T23:22:50Z",
+    "cd72b2a1e8f086fcceec": "2026-12-05T23:22:50Z",
+    "9f1cfe65a275df268877": "2026-12-05T23:22:50Z",
+    "27a7c2ea15e4f233a117": "2026-12-05T23:23:27Z",
+    "b3aef695bf9352ff62eb": "2026-12-05T23:23:27Z",
+    "2f9b657b40c763c91500": "2026-12-05T23:23:27Z",
+    "b16b9f0f4c04ca9a9140": "2026-12-05T23:23:49Z",
+    "f40fc30707989b6a6084": "2026-12-05T23:24:05Z",
+    "e37bb5430be7f4df66a6": "2026-12-05T23:24:05Z",
+    "a1ecf291d974bc6e6490": "2026-12-05T23:24:05Z",
+    "bfa9ada8f3dfecba6573": "2026-12-05T23:24:27Z",
+    "a4c394302268bc59140a": "2026-12-05T23:24:27Z",
+    "b773020c01827bac95b7": "2026-12-05T23:24:27Z",
+    "f09f924c9b00b786f4cd": "2026-12-05T23:24:54Z",
+    "cbe966efc2079b362cb3": "2026-12-05T23:25:19Z",
+    "1f614b044548d7e873e6": "2026-12-05T23:25:19Z",
+    "2e0823a4d99a36e0fc8e": "2026-12-05T23:25:19Z",
+    "267996b658f19e38abde": "2026-12-05T23:25:38Z",
+    "96f86c5cdae3bfef4618": "2026-12-05T23:25:38Z",
+    "18a8efe59ca3ede5fa09": "2026-12-05T23:25:38Z",
+    "305112df3c0f9b312a7b": "2026-12-05T23:26:01Z",
+    "e0d98736580f425f0118": "2026-12-05T23:26:24Z",
+    "6d1443f1dcfc03459957": "2026-12-05T23:26:24Z",
+    "4fba0cefa92a4feb72be": "2026-12-05T23:26:24Z",
+    "b4c7326fd9f9f86dccbe": "2026-12-05T23:26:38Z",
+    "2a714fa5bd01e0a1ab35": "2026-12-05T23:26:38Z",
+    "f6cce83a16ea5496cdb0": "2026-12-05T23:26:38Z",
+    "09858080e37daeff2197": "2026-12-05T23:27:02Z",
+    "fb0c02b98c1662f57b45": "2026-12-05T23:27:24Z",
+    "83b6f9117b74ce98ffbe": "2026-12-05T23:27:24Z",
+    "6e46fbde3db408b005ec": "2026-12-05T23:27:24Z",
+    "6996aa7dd47af5773362": "2026-12-05T23:27:41Z",
+    "25e93e1c220f545b48ea": "2026-12-05T23:27:41Z",
+    "711cb10fe6d1b7db1930": "2026-12-05T23:28:06Z",
+    "0d0067aa12b8563f5a1e": "2026-12-05T23:28:29Z",
+    "98166220b7bf61c5285b": "2026-12-05T23:28:53Z",
     "032ecf2512e31900afc0": "2026-11-26T05:31:54Z",
     "13627b9513951f719b4d": "2026-11-26T05:31:54Z",
     "a6ad315098d80d1ed3fc": "2026-11-26T05:31:54Z",
@@ -1001,7 +1004,6 @@
     "c0120ee4e32fd3487bd3": "2026-12-05T03:40:02Z",
     "c50c39dada8fea97b172": "2026-12-05T03:40:29Z",
     "a08fe67038a36d653663": "2026-12-05T03:40:29Z",
-    "1f614b044548d7e873e6": "2026-12-05T03:40:48Z",
     "ed448afe4e279f3544c9": "2026-12-05T03:40:48Z",
     "cb4cbc64f97dc0451d1d": "2026-12-05T03:40:48Z",
     "7c99e7982253964339c3": "2026-12-05T03:41:17Z",
@@ -1015,51 +1017,58 @@
     "3ce5e01793086ec0d223": "2026-12-05T03:46:41Z",
     "fd559ec44599350e29d1": "2026-12-05T03:47:08Z",
     "d1e2f92788251234eb05": "2026-12-05T03:48:00Z",
-    "bde952641bbbc9ac748a": "2026-12-05T20:59:27Z",
-    "83bcb7d6a4f395f70d94": "2026-12-05T20:59:27Z",
-    "791f84f869805df93bdd": "2026-12-05T20:59:27Z",
-    "cd72b2a1e8f086fcceec": "2026-12-05T20:59:51Z",
-    "9f1cfe65a275df268877": "2026-12-05T20:59:51Z",
-    "27a7c2ea15e4f233a117": "2026-12-05T20:59:51Z",
     "9c39b053ccdc9c27dedf": "2026-12-05T21:00:42Z",
-    "b3aef695bf9352ff62eb": "2026-12-05T21:01:05Z",
     "ace22471808578ad429b": "2026-12-05T21:01:05Z",
-    "2f9b657b40c763c91500": "2026-12-05T21:01:05Z",
-    "a1ecf291d974bc6e6490": "2026-12-05T21:01:25Z",
-    "f40fc30707989b6a6084": "2026-12-05T21:01:25Z",
-    "e37bb5430be7f4df66a6": "2026-12-05T21:01:25Z",
-    "26899cd679808f2fe817": "2026-12-05T21:01:52Z",
     "634f771e5d8b7c28b978": "2026-12-05T21:02:13Z",
-    "bfa9ada8f3dfecba6573": "2026-12-05T21:02:13Z",
     "61717ff5a3e97452cd9f": "2026-12-05T21:02:13Z",
-    "b773020c01827bac95b7": "2026-12-05T21:02:39Z",
     "26c00d05c1f8027fecc1": "2026-12-05T21:02:39Z",
     "c97a74f22bc5684e5b98": "2026-12-05T21:02:39Z",
-    "b16b9f0f4c04ca9a9140": "2026-12-05T21:03:01Z",
     "848ede8885b391d4ae7b": "2026-12-05T21:03:24Z",
-    "2e0823a4d99a36e0fc8e": "2026-12-05T21:03:24Z",
-    "267996b658f19e38abde": "2026-12-05T21:03:24Z",
     "9d3349bf18ea3aafb4e8": "2026-12-05T21:03:44Z",
     "526de4bc4a01c4b6e433": "2026-12-05T21:03:44Z",
     "c76f34fb7b297e117809": "2026-12-05T21:03:44Z",
     "036f559434f3d4860840": "2026-12-05T21:04:10Z",
-    "6d1443f1dcfc03459957": "2026-12-05T21:04:38Z",
-    "e0d98736580f425f0118": "2026-12-05T21:04:38Z",
     "03488888f53297c8e01b": "2026-12-05T21:04:38Z",
-    "83b6f9117b74ce98ffbe": "2026-12-05T21:05:03Z",
     "42c99471153ceed44570": "2026-12-05T21:05:03Z",
     "899a99451eb887a06570": "2026-12-05T21:05:03Z",
-    "305112df3c0f9b312a7b": "2026-12-05T21:05:28Z",
     "28768910323ad05deeb7": "2026-12-05T21:05:58Z",
     "9d3270bb19bbc6fb5a75": "2026-12-05T21:05:58Z",
     "d85269239332c8e55993": "2026-12-05T21:05:58Z",
-    "25e93e1c220f545b48ea": "2026-12-05T21:06:29Z",
     "4b1d14f62dec78a781f9": "2026-12-05T21:06:29Z",
     "ba4acdd495c1ef1e10f4": "2026-12-05T21:06:29Z",
     "9e1f379074fc34a51919": "2026-12-05T21:07:10Z",
     "b8c18d44cab5c45df13c": "2026-12-05T21:07:28Z",
     "e80feb154efdca5d0b3d": "2026-12-05T21:07:28Z",
-    "0d0067aa12b8563f5a1e": "2026-12-05T21:07:57Z"
+    "221841ab3a36aadeef54": "2026-12-06T02:17:55Z",
+    "e44802adee3180ffd4aa": "2026-12-06T02:17:55Z",
+    "40eb3219b170b34dffc2": "2026-12-06T02:17:55Z",
+    "53a313fef1b5d1b4dd4f": "2026-12-06T02:18:13Z",
+    "369963e6111ec92a5fb5": "2026-12-06T02:18:13Z",
+    "f1da8b7913478234f4ce": "2026-12-06T02:18:13Z",
+    "54dbcc2ea99be54e6d3a": "2026-12-06T02:18:46Z",
+    "5284e00622a9ce23274e": "2026-12-06T02:19:08Z",
+    "0ef6edfc2fa1254322ae": "2026-12-06T02:19:08Z",
+    "af8c5aa5774465b65ccb": "2026-12-06T02:19:08Z",
+    "b3666806d61b16456eb2": "2026-12-06T02:19:31Z",
+    "5d864c4bc37559827832": "2026-12-06T02:19:31Z",
+    "778bfd3925da21af044f": "2026-12-06T02:19:31Z",
+    "307f507d6b10f3c39126": "2026-12-06T02:19:56Z",
+    "d26d48a418d1dc025bbc": "2026-12-06T02:20:39Z",
+    "fa713201cdd1865e9a5b": "2026-12-06T02:20:39Z",
+    "57cb41fb17956d0a5e72": "2026-12-06T02:20:39Z",
+    "3341789b2f86ef30d2d0": "2026-12-06T02:20:58Z",
+    "5f1a03f3b9f6d546753f": "2026-12-06T02:21:31Z",
+    "92747adb7366e7ebf336": "2026-12-06T02:22:06Z",
+    "051a6d2dfa34733bb184": "2026-12-06T02:22:37Z",
+    "91a12e25d85169cbb75a": "2026-12-06T02:23:07Z",
+    "8eb178ec616f823717ab": "2026-12-06T02:23:30Z",
+    "369c6571d80046e79728": "2026-12-06T02:24:49Z",
+    "6d88a2dfd19d2bb81b56": "2026-12-06T02:25:51Z",
+    "ded5e8251f4b418f4b01": "2026-12-06T02:26:16Z",
+    "85b6cc5d58aacbb83b18": "2026-12-06T02:26:38Z",
+    "916c92437a293ca151bb": "2026-12-06T02:27:07Z",
+    "1118bbdaaf818886d355": "2026-12-06T02:27:32Z",
+    "bb9e82d408464f7ae989": "2026-12-06T02:28:00Z"
   },
   "sources": {
     "twitch-clip:AntsyPolishedKoupreyBibleThump-NHTlUqUqyb4BUNY3": {
@@ -2210,7 +2219,7 @@
       "title": "o primeiro streamer",
       "creator": "Cellbit",
       "duration": 45940.0,
-      "views": 273060,
+      "views": 273095,
       "published": "2026-11-30T18:07:48Z",
       "rights": "unspecified",
       "anchors": [],
@@ -2399,6 +2408,26 @@
       "recording": false,
       "recorded": ""
     },
+    "twitch-vod:2949040551": {
+      "key": "twitch-vod:2949040551",
+      "url": "https://www.twitch.tv/videos/2949040551",
+      "platform": "twitch-vod",
+      "title": "🦐 GTA 6 - FULL PLAYTHROUGH? I DON'T HAVE A DRIVERS LICENSE! 🩷 VCard set 4 out now @ !GG - Code: Orca for 10% off 🗣️📢",
+      "creator": "Shylily",
+      "duration": 27234.0,
+      "views": 233937,
+      "published": "2026-12-04T17:23:12Z",
+      "rights": "unspecified",
+      "anchors": [
+        22060.0,
+        21574.0,
+        25926.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
     "twitch-vod:2949112237": {
       "key": "twitch-vod:2949112237",
       "url": "https://www.twitch.tv/videos/2949112237",
@@ -2417,6 +2446,43 @@
       "recording": false,
       "recorded": ""
     },
+    "twitch-vod:2949182984": {
+      "key": "twitch-vod:2949182984",
+      "url": "https://www.twitch.tv/videos/2949182984",
+      "platform": "twitch-vod",
+      "title": "why yes I am the 2027 Bafta Games Awards Longlist reader *smirks* | GTA 6 (day 10)",
+      "creator": "Stormfall33",
+      "duration": 25383.0,
+      "views": 90676,
+      "published": "2026-12-04T20:07:40Z",
+      "rights": "unspecified",
+      "anchors": [
+        24212.0,
+        24565.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2949241778": {
+      "key": "twitch-vod:2949241778",
+      "url": "https://www.twitch.tv/videos/2949241778",
+      "platform": "twitch-vod",
+      "title": "IM EARLY, gta 6 continues then powerwash sim | Live on !YouTube | @quarterjade247",
+      "creator": "QuarterJade",
+      "duration": 21352.0,
+      "views": 77020,
+      "published": "2026-12-04T21:15:54Z",
+      "rights": "unspecified",
+      "anchors": [
+        13020.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
     "twitch-vod:2949496936": {
       "key": "twitch-vod:2949496936",
       "url": "https://www.twitch.tv/videos/2949496936",
@@ -2424,12 +2490,89 @@
       "title": "DAY 5 CH #1 GTA VI [PS5 Pro] | DROPS!! | SICK TODAY",
       "creator": "AdrianaChechik_",
       "duration": 25441.0,
-      "views": 283874,
+      "views": 284033,
       "published": "2026-12-05T02:06:26Z",
       "rights": "unspecified",
       "anchors": [
+        8351.0,
         8923.0,
-        8351.0
+        12778.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2949544043": {
+      "key": "twitch-vod:2949544043",
+      "url": "https://www.twitch.tv/videos/2949544043",
+      "platform": "twitch-vod",
+      "title": "🌴 CALL HER UNCLE GTA VI DAY 12 @SASHAGREY || !PATREON",
+      "creator": "sashagrey",
+      "duration": 21318.0,
+      "views": 143942,
+      "published": "2026-12-05T03:04:22Z",
+      "rights": "unspecified",
+      "anchors": [
+        2321.0,
+        4153.0,
+        3855.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2949851855": {
+      "key": "twitch-vod:2949851855",
+      "url": "https://www.twitch.tv/videos/2949851855",
+      "platform": "twitch-vod",
+      "title": "A Great Day for GTA (6)! - !Beanie is BACK - !Emberville on Jan 7th!",
+      "creator": "CohhCarnage",
+      "duration": 14242.0,
+      "views": 99012,
+      "published": "2026-12-05T12:53:54Z",
+      "rights": "unspecified",
+      "anchors": [
+        3859.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2949954901": {
+      "key": "twitch-vod:2949954901",
+      "url": "https://www.twitch.tv/videos/2949954901",
+      "platform": "twitch-vod",
+      "title": "Инопришеленцы -> Охота на демонов -> 3 глава🤩🌴2гл | 2k 60 FPS-PS 5 PRO | !Тг 🌄",
+      "creator": "LRU_ROSE",
+      "duration": 13683.0,
+      "views": 99462,
+      "published": "2026-12-05T15:12:08Z",
+      "rights": "unspecified",
+      "anchors": [
+        8233.0,
+        8119.0,
+        2042.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2950086575": {
+      "key": "twitch-vod:2950086575",
+      "url": "https://www.twitch.tv/videos/2950086575",
+      "platform": "twitch-vod",
+      "title": "GTA VI [Part 5] - unmuted vod on the !vods channel",
+      "creator": "vei",
+      "duration": 12061.0,
+      "views": 87133,
+      "published": "2026-12-05T17:00:36Z",
+      "rights": "unspecified",
+      "anchors": [
+        9744.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -3209,6 +3352,23 @@
       "alternate_cuts": []
     },
     {
+      "id": "16409fe5fdaa9b0eea0f",
+      "span": {
+        "source": "twitch-vod:2949182984",
+        "start": 24192.0,
+        "end": 24206.0
+      },
+      "theme": "chase",
+      "hook": "Jason bursts through the roof exit door to intercept a departing helicopter.",
+      "setup": "Lucia tells Jason to head to the roof to intercept the escaping helicopter.",
+      "payoff": "Jason leaps into the air and grabs onto the helicopter's undercarriage.",
+      "evidence": "Jason runs out onto the helipad and jumps onto the departing aircraft skid in mid-air.",
+      "score": 90.0,
+      "fingerprint": "c0d1493ba9e8e0c9.8080861d39382800.82acb1513d38f0f1",
+      "gta_vi_evidence": "Jason boards the helicopter and confronts passengers Andrés and Elonzo inside the cabin.",
+      "alternate_cuts": []
+    },
+    {
       "id": "2f7acb6a355a722347cb",
       "span": {
         "source": "twitch-vod:2943095062",
@@ -3464,6 +3624,23 @@
       "alternate_cuts": []
     },
     {
+      "id": "39527b66e61db680416c",
+      "span": {
+        "source": "twitch-vod:2949241778",
+        "start": 12965.12,
+        "end": 12981.12
+      },
+      "theme": "comedy",
+      "hook": "The streamer opens the laptop to reveal explicit messages and funny chats.",
+      "setup": "The player opens the laptop on the desk and browses through messaging apps.",
+      "payoff": "The streamer reads out a hilarious dating app message and reacts to the conversation.",
+      "evidence": "Streamer reads out loud: 'You weren't lying honey, that is a huge cock! Great girth, balls, begging to be sucked. I'd gladly fuck n suck that any day. 9/10'",
+      "score": 87.5,
+      "fingerprint": "43cfcf0f0f0f0706.49fff51517150f06.4beff51517150d06",
+      "gta_vi_evidence": "The screen displays the in-game laptop UI with messaging threads and a photo attachment.",
+      "alternate_cuts": []
+    },
+    {
       "id": "c8392089f6d963ef6359",
       "span": {
         "source": "twitch-vod:2947166671",
@@ -3495,6 +3672,23 @@
       "score": 87.0,
       "fingerprint": "636048f090d4840d.313130f4b8908404.313130f498d8c42d",
       "gta_vi_evidence": "",
+      "alternate_cuts": []
+    },
+    {
+      "id": "d1e424704d01e76f441d",
+      "span": {
+        "source": "twitch-vod:2949182984",
+        "start": 24221.0,
+        "end": 24231.0
+      },
+      "theme": "mission",
+      "hook": "Jason pins a character inside the helicopter cabin during flight.",
+      "setup": "Jason subdues the occupant against the interior frame with city lights visible below.",
+      "payoff": "Jason demands compliance, yelling, 'You motherfucking fake douche fuck!'",
+      "evidence": "Jason holds an occupant down and shouts threats inside the cabin.",
+      "score": 86.7,
+      "fingerprint": "c383b2a4cdd1c899.e2c2c28a192d2431.c48080000431060d",
+      "gta_vi_evidence": "Grand Theft Auto VI mission gameplay showing Jason pinning a character inside the aircraft.",
       "alternate_cuts": []
     },
     {
@@ -3753,6 +3947,23 @@
       "alternate_cuts": []
     },
     {
+      "id": "dcf71077e7dfe214b20f",
+      "span": {
+        "source": "twitch-vod:2949040551",
+        "start": 21510.0,
+        "end": 21538.5
+      },
+      "theme": "mission",
+      "hook": "Waitress addresses customers at the bar counter.",
+      "setup": "Customers sit at the bar asking for a drink before the show starts.",
+      "payoff": "Frankie Delight dances on the bar and another patron denies being with her as she steps away.",
+      "evidence": "Patrons order drinks, Frankie dances on the bar, and another character reacts by denying association.",
+      "score": 85.25,
+      "fingerprint": "c00082404161697c.6ec1216774616060.40c8936363737363",
+      "gta_vi_evidence": "The bar scene features high fidelity graphics and character models consistent with Grand Theft Auto VI leaks.",
+      "alternate_cuts": []
+    },
+    {
       "id": "b9ed4ac0b018c8ed8b14",
       "span": {
         "source": "twitch-clip:AntsyPolishedKoupreyBibleThump-NHTlUqUqyb4BUNY3",
@@ -3903,6 +4114,23 @@
           "alternate_cuts": []
         }
       ]
+    },
+    {
+      "id": "6facdec90d9cd1aee9ad",
+      "span": {
+        "source": "twitch-vod:2950086575",
+        "start": 9711.5,
+        "end": 9724.0
+      },
+      "theme": "mission",
+      "hook": "Lucia draws her pistol and engages approaching police officers in the dark room.",
+      "setup": "Lucia and Jason try to survive the police ambush after being uncuffed.",
+      "payoff": "Both characters are shot down and killed during the intense shootout, leading to mission failure.",
+      "evidence": "Lucia shoots at the entering police officers until both Jason and Lucia are killed on screen.",
+      "score": 84.35,
+      "fingerprint": "ca29213131352520.d888381838306460.8c343c7470706464",
+      "gta_vi_evidence": "The sequence displays character models, animations, and the 'Tourist Trap' mission failure screen with GTA VI UI design.",
+      "alternate_cuts": []
     },
     {
       "id": "9206a8cb7483fca8686e",
@@ -4754,6 +4982,23 @@
       "alternate_cuts": []
     },
     {
+      "id": "63f1d08d83469a1bc496",
+      "span": {
+        "source": "twitch-vod:2949851855",
+        "start": 3825.0,
+        "end": 3837.0
+      },
+      "theme": "chase",
+      "hook": "Jason mounts the bicycle as the stranger shouts in protest.",
+      "setup": "Jason listens to the cyclist talk about being a cyclist in Leonida before taking the bike.",
+      "payoff": "The stranger yells 'No, no, you can't take that!' and shouts 'You're stealing my identity!' while chasing Jason.",
+      "evidence": "Jason rides away on the bicycle while the stranger shouts at him.",
+      "score": 81.8,
+      "fingerprint": "4140414148506060.8606404656507064.0726bb6656577772",
+      "gta_vi_evidence": "The player controls Jason interacting with a stranger and HUD elements in Leonida.",
+      "alternate_cuts": []
+    },
+    {
       "id": "dd623bf74053c27be90c",
       "span": {
         "source": "twitch-clip:SquarePhilanthropicGarbageOSsloth-Cc0LdBQc6lRbz2B8",
@@ -4771,6 +5016,23 @@
       "alternate_cuts": []
     },
     {
+      "id": "1db9b7ae5f528e16b7bf",
+      "span": {
+        "source": "twitch-vod:2949954901",
+        "start": 8234.5,
+        "end": 8259.0
+      },
+      "theme": "mission",
+      "hook": "Jason approaches Lucia at the gas station parking lot.",
+      "setup": "Jason walks over and starts interacting with Lucia near the gas station pumps.",
+      "payoff": "They initiate hand-holding and begin walking together across the station.",
+      "evidence": "Jason and Lucia meet up, trigger relationship prompts, hold hands, and walk together.",
+      "score": 81.65,
+      "fingerprint": "89972454910d0e2f.062c42529607470d.178e424ad606434b",
+      "gta_vi_evidence": "On-screen prompts show relationship controls and character names Jason and Lucia interacting in Leonida.",
+      "alternate_cuts": []
+    },
+    {
       "id": "f1830ce132dfadfaaed1",
       "span": {
         "source": "twitch-vod:2934030540",
@@ -4785,6 +5047,23 @@
       "score": 81.0,
       "fingerprint": "bc34842c6f2e3a7c.abbd9e96dab0b060.03170c242c34656d",
       "gta_vi_evidence": "",
+      "alternate_cuts": []
+    },
+    {
+      "id": "baff08ac1f1e237ae366",
+      "span": {
+        "source": "twitch-vod:2949544043",
+        "start": 4116.0,
+        "end": 4133.0
+      },
+      "theme": "other",
+      "hook": "Lucia brings up a strange dream about her mother's apartment.",
+      "setup": "Lucia and Jason walk hand in hand through resort pathways discussing dreams.",
+      "payoff": "Lucia describes being low on diapers and a power outage during the nightmare.",
+      "evidence": "Lucia talks about a nightmare involving her mom's apartment, being low on diapers, and a power outage.",
+      "score": 80.5,
+      "fingerprint": "cb0c0ccecd47c6c7.c50c0ecccccccccc.0fcf99f1f232ba6c",
+      "gta_vi_evidence": "Lucia and Jason walking together in Washington Beach with HUD elements matching leaked GTA VI development footage.",
       "alternate_cuts": []
     },
     {
@@ -4938,6 +5217,23 @@
       "score": 80.5,
       "fingerprint": "044d41c5c99b1c08.00a989cbd0aceaea.202c64f4e4753513",
       "gta_vi_evidence": "Dialogue and character models matching Grand Theft Auto VI club scenes.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "865434ba63379977d157",
+      "span": {
+        "source": "twitch-vod:2949040551",
+        "start": 21545.0,
+        "end": 21558.0
+      },
+      "theme": "party",
+      "hook": "A performer steps center stage in a cowboy hat as the crowd cheers.",
+      "setup": "The host takes the mic in front of a neon Ladies Night backdrop.",
+      "payoff": "The performer dances and hypes up the venue while the crowd raises their hands.",
+      "evidence": "The camera pans to the stage where the cowboy-hat-wearing host interacts with the energized bar patrons.",
+      "score": 80.5,
+      "fingerprint": "c843034363636363.c098cfde4e4e787c.f72434385a796968",
+      "gta_vi_evidence": "Confirmed Grand Theft Auto VI bar scene featuring NPC crowd reactions and stage lighting authentic to the leak.",
       "alternate_cuts": []
     },
     {
