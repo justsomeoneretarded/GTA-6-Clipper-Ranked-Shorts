@@ -1,25 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T15:18:07Z",
+  "generated_at": "2026-12-17T23:19:10Z",
   "scanned": {
-    "e08bce975dee3ca1608b": "2026-12-07T17:19:30Z",
-    "9b1d3b20701cb6636d51": "2026-12-07T17:19:30Z",
-    "b5e20330da6391782a2c": "2026-12-07T17:19:30Z",
-    "e37d5841cd8b623d1590": "2026-12-07T17:21:33Z",
-    "d070e10b3fa0b8f1b62c": "2026-12-07T17:22:27Z",
-    "b52f0e6c1c1fd4ef76d1": "2026-12-07T17:22:45Z",
-    "ee013f22d965d59330cd": "2026-12-07T17:22:52Z",
-    "40dce0975a53d07a64b0": "2026-12-07T17:25:34Z",
-    "0a21e1997153f0d0c0d1": "2026-12-07T17:25:41Z",
-    "f8fd57f3a2027a4c6ca8": "2026-12-07T17:26:01Z",
-    "1ea271e366a8403c4e4b": "2026-12-07T17:26:15Z",
-    "fe8dfdaa6f7130a3ae5e": "2026-12-07T17:28:39Z",
-    "aba690506117dfba6143": "2026-12-07T17:28:54Z",
-    "3b824211eec95609380f": "2026-12-07T17:29:03Z",
-    "8ae2089ac66feab85ab6": "2026-12-07T17:29:20Z",
-    "8b1eeb7d05d3fe85e99c": "2026-12-07T17:29:31Z",
-    "d2a166637c4c2e6cd334": "2026-12-07T17:29:53Z",
-    "b26e682ff93a22f77ba7": "2026-12-07T17:32:17Z",
     "ddff2dc27848e2f0e3c4": "2026-12-08T05:45:16Z",
     "0a031f5bd82c1a74c809": "2026-12-08T05:45:16Z",
     "3e333e781ffd617c95e0": "2026-12-08T05:45:16Z",
@@ -517,6 +499,46 @@
     "bad361f15cece0ee2b3c": "2026-12-17T11:56:16Z",
     "70e3b53783b80215837a": "2026-12-17T11:56:24Z",
     "d00266fc6547fceefe33": "2026-12-17T11:56:31Z",
+    "6e625095d76ce6164b5c": "2026-12-17T21:23:59Z",
+    "c1b6ac375716575fc1c3": "2026-12-17T21:23:59Z",
+    "eb9277b1d57c9aecb8af": "2026-12-17T21:23:59Z",
+    "a30da5123d13717f9b2f": "2026-12-17T21:24:29Z",
+    "93529a3b96d37b9c4edd": "2026-12-17T21:24:29Z",
+    "006c8ce621f468f999b0": "2026-12-17T21:24:29Z",
+    "e6ccdb44ee943890ec95": "2026-12-17T21:25:07Z",
+    "4d3d7620420ff291a47b": "2026-12-17T21:25:36Z",
+    "192323b86cfc5f6b93d6": "2026-12-17T21:25:36Z",
+    "e73e03393fb57c02b9d0": "2026-12-17T21:25:36Z",
+    "e6ffa14f1fa59ebae19e": "2026-12-17T21:26:08Z",
+    "5bf1e94b5a3a0d926301": "2026-12-17T21:26:08Z",
+    "c597c10bc86e6308ef78": "2026-12-17T21:26:08Z",
+    "8ebaf944b8b2c3a8eb28": "2026-12-17T21:26:36Z",
+    "35c0383f54fd67dbde66": "2026-12-17T21:27:17Z",
+    "2e4048d2b3804996d28f": "2026-12-17T21:27:17Z",
+    "0416f8c237a7437d7e01": "2026-12-17T21:27:17Z",
+    "117dc047ae42f352f084": "2026-12-17T21:28:02Z",
+    "d2d3d287d00ba4bb1d56": "2026-12-17T21:28:02Z",
+    "226856ad5c253749ef5c": "2026-12-17T21:28:02Z",
+    "c6dfd32de06b36e91468": "2026-12-17T21:28:23Z",
+    "b09eb4a903396386364b": "2026-12-17T21:28:47Z",
+    "dbbd69db4fc99bef7344": "2026-12-17T21:28:47Z",
+    "bd45bd657f7332f1292b": "2026-12-17T21:28:47Z",
+    "5cf45843f73702c463ea": "2026-12-17T21:29:20Z",
+    "b8948c35d436091c2c66": "2026-12-17T21:29:20Z",
+    "1a423a20d2cf572ad097": "2026-12-17T21:29:20Z",
+    "ee65177255ea41725ee6": "2026-12-17T21:30:24Z",
+    "4580902a71917688e3dd": "2026-12-17T21:30:53Z",
+    "f6de4280a885ed95bec7": "2026-12-17T21:30:53Z",
+    "4f9c73f07f1de0935bc2": "2026-12-17T21:30:53Z",
+    "4f7b0718fa11ef0a1a6c": "2026-12-17T21:31:16Z",
+    "f959755b89e9e17a71f9": "2026-12-17T21:31:16Z",
+    "9ae33224dc25d6325ae2": "2026-12-17T21:31:16Z",
+    "ccb3627479dea26b1696": "2026-12-17T21:31:48Z",
+    "dd799cbde5c85b2e8408": "2026-12-17T21:32:00Z",
+    "b0d01184748de3803a3d": "2026-12-17T21:32:35Z",
+    "9121fe561afdf1a1741c": "2026-12-17T21:32:59Z",
+    "14492ed38e0f6981e568": "2026-12-17T21:34:38Z",
+    "273cd56dbc7360305433": "2026-12-17T21:35:12Z",
     "4e0176dec01bf3e85268": "2026-12-07T23:57:40Z",
     "8e781a941c96b4d25e63": "2026-12-07T23:57:40Z",
     "e0c1faa7ace9157a4420": "2026-12-07T23:58:40Z",
@@ -845,8 +867,6 @@
     "cf5ce47ee3713532785b": "2026-12-16T20:39:53Z",
     "0384ee154194af472a09": "2026-12-17T01:37:27Z",
     "9a9d2897376752831a5f": "2026-12-17T01:37:27Z",
-    "0416f8c237a7437d7e01": "2026-12-17T01:37:59Z",
-    "e73e03393fb57c02b9d0": "2026-12-17T01:37:59Z",
     "e1121725d10e17f5e824": "2026-12-17T01:37:59Z",
     "7c19b880e1393ba99088": "2026-12-17T01:39:02Z",
     "ff28225724d8289bbbea": "2026-12-17T01:39:28Z",
@@ -879,20 +899,51 @@
     "34a4d07e3fd47b94941f": "2026-12-17T01:49:35Z",
     "634abf97e0e228866dc7": "2026-12-17T01:50:05Z",
     "53176b724a9698c6baf1": "2026-12-17T15:07:00Z",
-    "c1b6ac375716575fc1c3": "2026-12-17T15:07:22Z",
-    "93529a3b96d37b9c4edd": "2026-12-17T15:07:45Z",
-    "192323b86cfc5f6b93d6": "2026-12-17T15:08:05Z",
-    "e6ccdb44ee943890ec95": "2026-12-17T15:08:46Z",
-    "2e4048d2b3804996d28f": "2026-12-17T15:09:10Z",
     "87f5b624218bb22cf9c2": "2026-12-17T15:09:24Z",
     "dc0faa99da254206abdf": "2026-12-17T15:09:33Z",
     "2ce66f3b66e113703177": "2026-12-17T15:09:51Z",
     "bbaf389cf6f0afdd436d": "2026-12-17T15:10:02Z",
-    "8ebaf944b8b2c3a8eb28": "2026-12-17T15:10:48Z",
     "cc05a49d7323f02200c9": "2026-12-17T15:12:23Z",
     "31cf91f79110aacdd129": "2026-12-17T15:13:26Z",
-    "ccb3627479dea26b1696": "2026-12-17T15:13:51Z",
-    "7f1ff8614c573f376eea": "2026-12-17T15:14:49Z"
+    "7f1ff8614c573f376eea": "2026-12-17T15:14:49Z",
+    "b830f2b9eabf97372806": "2026-12-17T23:08:35Z",
+    "53d9202abf68637e9de0": "2026-12-17T23:08:35Z",
+    "9f4048bea6f1e61c1669": "2026-12-17T23:08:35Z",
+    "e6b07d5ec20f545c0995": "2026-12-17T23:08:54Z",
+    "7a8552eddf2be09c28f5": "2026-12-17T23:08:54Z",
+    "27baa33fe185b559bcec": "2026-12-17T23:08:54Z",
+    "1063ff3a926c53dcdad3": "2026-12-17T23:09:33Z",
+    "9cafaf3d015076e1c376": "2026-12-17T23:09:53Z",
+    "58a4bec872aeba23533b": "2026-12-17T23:09:53Z",
+    "38b88e9f8012e25e055c": "2026-12-17T23:09:53Z",
+    "f7f8c64d96bde01585b5": "2026-12-17T23:10:10Z",
+    "e828ddd13432cd87192a": "2026-12-17T23:10:10Z",
+    "246f28dd01d068d88d69": "2026-12-17T23:10:10Z",
+    "54d8f964b03b0d116187": "2026-12-17T23:10:29Z",
+    "c2fe7163e76cedc5c03f": "2026-12-17T23:10:55Z",
+    "2022a72fd10ea5ddb223": "2026-12-17T23:10:55Z",
+    "b5b8c2334eac07f03029": "2026-12-17T23:10:55Z",
+    "8117813cc0bd2488ad13": "2026-12-17T23:11:20Z",
+    "0d3235f5ad7e2e60aada": "2026-12-17T23:11:20Z",
+    "59340db16389c147c8dd": "2026-12-17T23:11:20Z",
+    "2601bc0f8305e15ab809": "2026-12-17T23:11:44Z",
+    "3988184bd4554b7e6426": "2026-12-17T23:11:59Z",
+    "2baaa6d316a84eb3ea66": "2026-12-17T23:11:59Z",
+    "45578935aa5823cf91cc": "2026-12-17T23:11:59Z",
+    "1cb8f579d5a5e49bd883": "2026-12-17T23:12:17Z",
+    "95279dbcb30fc82df893": "2026-12-17T23:12:17Z",
+    "48ba1be100379d9012ee": "2026-12-17T23:12:17Z",
+    "cc2c434ba71704197e49": "2026-12-17T23:12:36Z",
+    "71d0eb7b02422f977171": "2026-12-17T23:12:54Z",
+    "c6374655547213c04f27": "2026-12-17T23:12:54Z",
+    "48667753ffd540e7c0ee": "2026-12-17T23:12:54Z",
+    "7eb451ce9ef5281259a4": "2026-12-17T23:13:33Z",
+    "cbbcc17e70a186d5aac8": "2026-12-17T23:14:03Z",
+    "3404e90ed794b218d31f": "2026-12-17T23:15:52Z",
+    "e8d75b56d4f7dd58a583": "2026-12-17T23:16:30Z",
+    "40a0d4f9d940cf309031": "2026-12-17T23:16:54Z",
+    "d34916edcb8f8e9ff9a9": "2026-12-17T23:17:13Z",
+    "b13c0082a0a6829b7827": "2026-12-17T23:17:54Z"
   },
   "sources": {
     "twitch-clip:BlindingProtectiveOkapiBleedPurple-N66JI6pnbfm8xiFv": {
@@ -959,22 +1010,6 @@
       "recording": false,
       "recorded": ""
     },
-    "twitch-clip:ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji": {
-      "key": "twitch-clip:ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji",
-      "url": "https://clips.twitch.tv/ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji",
-      "platform": "twitch-clip",
-      "title": "[HAPPY THANKSGIVING!] A GREAT DAY of GTA 6! - !SubGift - !Beanie is BACK in the store! - PS5 Pro - !Emberville (Jan 7th!)",
-      "creator": "CohhCarnage",
-      "duration": 30.0,
-      "views": 3,
-      "published": "2026-11-26T15:22:06Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
     "twitch-clip:ConsiderateSpinelessBisonArgieB8--iBc-WSStPJXbVXf": {
       "key": "twitch-clip:ConsiderateSpinelessBisonArgieB8--iBc-WSStPJXbVXf",
       "url": "https://clips.twitch.tv/ConsiderateSpinelessBisonArgieB8--iBc-WSStPJXbVXf",
@@ -1023,22 +1058,6 @@
       "recording": false,
       "recorded": "2026-12-14T05:35:13Z"
     },
-    "twitch-clip:FaithfulSavoryRuffHumbleLife-wav0vgHHlYO2qWtb": {
-      "key": "twitch-clip:FaithfulSavoryRuffHumbleLife-wav0vgHHlYO2qWtb",
-      "url": "https://clips.twitch.tv/FaithfulSavoryRuffHumbleLife-wav0vgHHlYO2qWtb",
-      "platform": "twitch-clip",
-      "title": "AYOOOO WOAH WHAT ARE WE WATCHING LOL",
-      "creator": "ohnePixel",
-      "duration": 60.0,
-      "views": 767,
-      "published": "2026-11-26T20:17:48Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "twitch-vod:2941322278",
-      "parent_offset": 22572.0,
-      "recording": false,
-      "recorded": "2026-11-26T20:16:28Z"
-    },
     "twitch-clip:FurtiveResoluteIguanaTheRinger-FUoIkSkjIxRkCzav": {
       "key": "twitch-clip:FurtiveResoluteIguanaTheRinger-FUoIkSkjIxRkCzav",
       "url": "https://clips.twitch.tv/FurtiveResoluteIguanaTheRinger-FUoIkSkjIxRkCzav",
@@ -1086,6 +1105,22 @@
       "parent_offset": 16911.0,
       "recording": false,
       "recorded": "2026-11-28T00:37:52Z"
+    },
+    "twitch-clip:IntelligentShyBatteryDancingBaby-xWytGmnsJzGe5UJD": {
+      "key": "twitch-clip:IntelligentShyBatteryDancingBaby-xWytGmnsJzGe5UJD",
+      "url": "https://clips.twitch.tv/IntelligentShyBatteryDancingBaby-xWytGmnsJzGe5UJD",
+      "platform": "twitch-clip",
+      "title": "50 лет разработки",
+      "creator": "LRU_ROSE",
+      "duration": 35.0,
+      "views": 826,
+      "published": "2026-12-17T18:51:41Z",
+      "rights": "unspecified",
+      "anchors": [],
+      "parent": "twitch-vod:2961278263",
+      "parent_offset": 12426.0,
+      "recording": false,
+      "recorded": "2026-12-17T18:49:45Z"
     },
     "twitch-clip:LaconicQuaintInternHeyGirl-XkrE0Nyfx43x3qr8": {
       "key": "twitch-clip:LaconicQuaintInternHeyGirl-XkrE0Nyfx43x3qr8",
@@ -1199,6 +1234,22 @@
       "recording": false,
       "recorded": "2026-12-03T05:10:23Z"
     },
+    "twitch-clip:SteamyCuriousChinchillaDxAbomb-C_nakJDiM9Y7tXPi": {
+      "key": "twitch-clip:SteamyCuriousChinchillaDxAbomb-C_nakJDiM9Y7tXPi",
+      "url": "https://clips.twitch.tv/SteamyCuriousChinchillaDxAbomb-C_nakJDiM9Y7tXPi",
+      "platform": "twitch-clip",
+      "title": "elephant truck on stream",
+      "creator": "nyanners",
+      "duration": 28.0,
+      "views": 272,
+      "published": "2026-12-17T03:45:36Z",
+      "rights": "unspecified",
+      "anchors": [],
+      "parent": "twitch-vod:2960722234",
+      "parent_offset": 18966.0,
+      "recording": false,
+      "recorded": "2026-12-17T03:41:10Z"
+    },
     "twitch-clip:StrongPowerfulAlligator4Head-FCJiJcghw79jMYjx": {
       "key": "twitch-clip:StrongPowerfulAlligator4Head-FCJiJcghw79jMYjx",
       "url": "https://clips.twitch.tv/StrongPowerfulAlligator4Head-FCJiJcghw79jMYjx",
@@ -1214,22 +1265,6 @@
       "parent_offset": 5275.0,
       "recording": false,
       "recorded": "2026-12-04T09:54:25Z"
-    },
-    "twitch-clip:TacitBlushingPhoneBabyRage-OoHm5ExPmMg4sHBE": {
-      "key": "twitch-clip:TacitBlushingPhoneBabyRage-OoHm5ExPmMg4sHBE",
-      "url": "https://clips.twitch.tv/TacitBlushingPhoneBabyRage-OoHm5ExPmMg4sHBE",
-      "platform": "twitch-clip",
-      "title": "hello there",
-      "creator": "ironmouse",
-      "duration": 45.0,
-      "views": 21,
-      "published": "2026-11-26T15:42:12Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "twitch-vod:2940912874",
-      "parent_offset": 51500.0,
-      "recording": false,
-      "recorded": "2026-11-26T15:39:55Z"
     },
     "twitch-clip:UnusualRoughMonkeyDatSheffy-YHJVp_HPyXxiFr8Y": {
       "key": "twitch-clip:UnusualRoughMonkeyDatSheffy-YHJVp_HPyXxiFr8Y",
@@ -1262,38 +1297,6 @@
       "parent_offset": 13021.0,
       "recording": false,
       "recorded": "2026-12-07T14:01:32Z"
-    },
-    "twitch-vod:2941483018": {
-      "key": "twitch-vod:2941483018",
-      "url": "https://www.twitch.tv/videos/2941483018",
-      "platform": "twitch-vod",
-      "title": "GTA VI: ALIENS, HURACANES y MÁS MITOS 👽",
-      "creator": "juansguarnizo",
-      "duration": 30420.0,
-      "views": 199529,
-      "published": "2026-11-26T17:35:24Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2941535822": {
-      "key": "twitch-vod:2941535822",
-      "url": "https://www.twitch.tv/videos/2941535822",
-      "platform": "twitch-vod",
-      "title": "🚉GTA6 VICE CITY CH4🚉DRAMA🚉CENKSGIVING!!!!🚉ARMY LEAD BOMB OVER IOWA🗽CHIRLA AND NILC DONOS MAKE ME BLOND!🗽 !donate",
-      "creator": "HasanAbi",
-      "duration": 26470.0,
-      "views": 594394,
-      "published": "2026-11-26T18:35:45Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
     },
     "twitch-vod:2941947309": {
       "key": "twitch-vod:2941947309",
@@ -2520,14 +2523,10 @@
       "title": "Obtaining the best 10 cars to register in GTA 6",
       "creator": "DarkViperAU",
       "duration": 16962.0,
-      "views": 27278,
+      "views": 27329,
       "published": "2026-12-15T22:21:28Z",
       "rights": "unspecified",
-      "anchors": [
-        13302.0,
-        15689.0,
-        13730.0
-      ],
+      "anchors": [],
       "parent": "",
       "parent_offset": null,
       "recording": false,
@@ -2547,6 +2546,26 @@
         8609.0,
         12027.0,
         7949.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2961278263": {
+      "key": "twitch-vod:2961278263",
+      "url": "https://www.twitch.tv/videos/2961278263",
+      "platform": "twitch-vod",
+      "title": "Чилл - 3 глава🤩🌴 | 2k 60 FPS-PS 5 PRO | !Тг 🌄",
+      "creator": "LRU_ROSE",
+      "duration": 13863.0,
+      "views": 1064,
+      "published": "2026-12-17T15:22:39Z",
+      "rights": "unspecified",
+      "anchors": [
+        12426.0,
+        10214.0,
+        2785.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -2673,23 +2692,6 @@
       ]
     },
     {
-      "id": "1fdd7415c377d01e8a41",
-      "span": {
-        "source": "twitch-vod:2941535822",
-        "start": 10872.91,
-        "end": 10896.41
-      },
-      "theme": "mission",
-      "hook": "Lucia answers an incoming video call from Dre'Quan, who looks distressed and reports that Cash City members tried stuffing him into a trunk.",
-      "setup": "Lucia checks her phone on a rooftop while a helicopter hovers, and Dre'Quan appears on screen recounting the ambush.",
-      "payoff": "Cash City members break into Dre'Quan's location during the video call, shouting at him and dragging him away as he screams for them to get off him.",
-      "evidence": "Dre'Quan video calls Lucia and is forcibly abducted on camera by Cash City members.",
-      "score": 91.0,
-      "fingerprint": "44164759554dadc9.4d0406252d8d9918.0f32b33311b5e488",
-      "gta_vi_evidence": "Dre'Quan says 'Man, some Cash City niggas really just tried put me in a trunk!' on a mobile phone interface inside Grand Theft Auto VI.",
-      "alternate_cuts": []
-    },
-    {
       "id": "16409fe5fdaa9b0eea0f",
       "span": {
         "source": "twitch-vod:2949182984",
@@ -2806,23 +2808,6 @@
       "score": 89.25,
       "fingerprint": "20cbca484c230616.5b5fba717ad8d9d9.109a4ac849102038",
       "gta_vi_evidence": "Cinematic cutscene featuring GTA VI character models and mission narrative context.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "aad12958afae7dce82bf",
-      "span": {
-        "source": "twitch-clip:ConfidentSaltyTireDxAbomb-iIk3rDuqpzOYa8ji",
-        "start": 0.0,
-        "end": 20.0
-      },
-      "theme": "comedy",
-      "hook": "Homeowner panics over unexpected package delivery in her garage.",
-      "setup": "Lucia drops off a box for a nervous homeowner trying to hide her illicit business from her husband.",
-      "payoff": "The homeowner declares she'd rather be shot in the face than have her husband find out.",
-      "evidence": "The entire dialogue exchange from the homeowner asking to put the boxes in quick to her final remark about being shot in the face.",
-      "score": 89.25,
-      "fingerprint": "e1c1e746662cac0c.3302666269600000.9880614362400100",
-      "gta_vi_evidence": "Grand Theft Auto VI gameplay featuring Lucia delivering a package and interacting with the homeowner.",
       "alternate_cuts": []
     },
     {
@@ -3267,23 +3252,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "d023d534576ce93da6f4",
-      "span": {
-        "source": "twitch-vod:2941535822",
-        "start": 14675.0,
-        "end": 14693.0
-      },
-      "theme": "mission",
-      "hook": "Terre inspects the backyard brick oven while the group watches closely.",
-      "setup": "Terre asks about the pizza oven and insists it stays, leading Bones to joke about making dough before calling it delicious.",
-      "payoff": "Terre abruptly switches to Spanish and orders them to go to the car.",
-      "evidence": "Terre asks What's this? and then orders everyone to go to the car in Spanish.",
-      "score": 85.75,
-      "fingerprint": "0bc3b7151dedcec9.0f0c07a3d353a6a9.075d8f85b5363632",
-      "gta_vi_evidence": "Characters discuss the outdoor pizza oven in a rendered cinematic scene corresponding to Grand Theft Auto VI.",
-      "alternate_cuts": []
-    },
-    {
       "id": "f220792da2ae20ce9f66",
       "span": {
         "source": "twitch-vod:2946170714",
@@ -3656,6 +3624,23 @@
       "alternate_cuts": []
     },
     {
+      "id": "9ec68afead32d8317b83",
+      "span": {
+        "source": "twitch-clip:SteamyCuriousChinchillaDxAbomb-C_nakJDiM9Y7tXPi",
+        "start": 0.0,
+        "end": 12.0
+      },
+      "theme": "comedy",
+      "hook": "A nude man showing jewelry in a motel room.",
+      "setup": "Lucia and another character enter a motel room where a nude man is standing and talking.",
+      "payoff": "The man holds up a piece of jewelry while speaking, leading to an awkward standoff.",
+      "evidence": "Halifax: This bag, there's no bronze. Just my gift from Anna. Halifax: Oh my, Darling, it is too much. Local: I saw you admiring it. Halifax: Isn't that delicious? Local: Now, who are you exactly?",
+      "score": 84.0,
+      "fingerprint": "606341c9c9c9c9c9.c1c7c7e4cddc1809.306261c96169e9e9",
+      "gta_vi_evidence": "The character models of Lucia and Jason appear alongside dialogue matching verified GTA VI leaked development footage.",
+      "alternate_cuts": []
+    },
+    {
       "id": "478878f21cad91294bd5",
       "span": {
         "source": "twitch-vod:2953104888",
@@ -3911,23 +3896,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "32aa2a63afec7246d777",
-      "span": {
-        "source": "twitch-clip:TacitBlushingPhoneBabyRage-OoHm5ExPmMg4sHBE",
-        "start": 0.0,
-        "end": 12.5
-      },
-      "theme": "party",
-      "hook": "Lucia walks out of a room and checks behind a door into a party bedroom.",
-      "setup": "Lucia explores a house party environment, opening doors to see what is happening inside.",
-      "payoff": "A partygoer on the bed turns around and says Hi! to Lucia.",
-      "evidence": "Lucia walking down the hallway, opening a door, and encountering people on the bed who speak.",
-      "score": 83.33,
-      "fingerprint": "088ccc682c260f0f.8f8dc9db9b9b9991.eee67670a62775ed",
-      "gta_vi_evidence": "Grand Theft Auto VI gameplay featuring Lucia in a gold dress interacting inside a house party.",
-      "alternate_cuts": []
-    },
-    {
       "id": "b9765b1c2b24286a0270",
       "span": {
         "source": "twitch-vod:2944331680",
@@ -4080,37 +4048,20 @@
       "alternate_cuts": []
     },
     {
-      "id": "701a581557efcc1efd40",
+      "id": "acc33e5215a23ba65e9f",
       "span": {
-        "source": "twitch-vod:2941483018",
-        "start": 18362.0,
-        "end": 18386.0
-      },
-      "theme": "driving",
-      "hook": "A red sports car pulls out into bright sunlight and navigates city traffic.",
-      "setup": "The red sports car cruises down the street past cars and palm trees.",
-      "payoff": "The car veers off-road into a building wall, causing a pedestrian to yell and scramble over the hood.",
-      "evidence": "The vehicle drives down a sunny street and crashes into a storefront, pinning a person in green clothes against the wall.",
-      "score": 82.5,
-      "fingerprint": "0f064e0f17337373.8009a9e1c12370d6.393f3b7b7b73f1db",
-      "gta_vi_evidence": "The vehicle dashboard and navigation minimap display Spanish prompts ('Gira a la izquierda') alongside detailed next-gen lighting typical of GTA VI gameplay.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "127b1319ca3186127104",
-      "span": {
-        "source": "twitch-clip:FaithfulSavoryRuffHumbleLife-wav0vgHHlYO2qWtb",
+        "source": "twitch-clip:IntelligentShyBatteryDancingBaby-xWytGmnsJzGe5UJD",
         "start": 0.0,
-        "end": 11.0
+        "end": 35.0
       },
-      "theme": "comedy",
-      "hook": "Hurry up! It's almost my turn! I want it!",
-      "setup": "A character in a yellow cap applies lotion to someone sunbathing while others wait.",
-      "payoff": "The character directs camera angles and character turns.",
-      "evidence": "Character dialogue and gameplay action during sunbathing.",
+      "theme": "other",
+      "hook": "Driving at night when the game suddenly crashes.",
+      "setup": "A player is driving a car down a city street at night.",
+      "payoff": "The game crashes to a PlayStation 5 system error screen showing Grand Theft Auto VI.",
+      "evidence": "The car drives down the street before the crash dialog appears.",
       "score": 82.5,
-      "fingerprint": "73e3f23238999898.8ccccccce1c2c5a5.0dca8898d8c8c880",
-      "gta_vi_evidence": "In-game prompts and character models characteristic of GTA VI leaks.",
+      "fingerprint": "ce064e4f17346a42.7e7e3e3f3f3f3333.7e7e3e3f7f393333",
+      "gta_vi_evidence": "Grand Theft Auto VI title on the system error screen and home screen.",
       "alternate_cuts": []
     },
     {
