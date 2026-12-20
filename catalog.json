@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T22:37:13Z",
+  "generated_at": "2026-12-20T13:34:38Z",
   "scanned": {
     "2f7c64d6ae99cdd5a91c": "2026-12-10T21:03:51Z",
     "fdc1ea36dbad8272e1ae": "2026-12-10T21:03:51Z",
@@ -576,19 +576,45 @@
     "185b9d8f9dfa072b82a8": "2026-12-19T20:29:58Z",
     "15e88dbdb5d06a32391f": "2026-12-19T20:30:16Z",
     "0c8a0c81063f178e0c8e": "2026-12-19T20:31:03Z",
-    "b56f09492af624d6f685": "2026-12-09T22:26:54Z",
-    "ba62b1d99c3b8d99abc0": "2026-12-09T22:26:54Z",
-    "cdf11f44e1bb5446022d": "2026-12-09T22:26:54Z",
-    "501a28d2306736ed1b20": "2026-12-09T22:27:24Z",
-    "1c82af2cc1e3a833639b": "2026-12-09T22:28:43Z",
-    "5e01d0bec31b5a8b8b9b": "2026-12-09T22:29:32Z",
-    "d3f6569274d91d754efa": "2026-12-09T22:30:01Z",
-    "97eae683fe0d74036aa9": "2026-12-09T22:30:49Z",
-    "cc5b0fa4608647b52e20": "2026-12-09T22:31:43Z",
-    "60df88dd2ee8fce0e4c9": "2026-12-09T22:32:35Z",
-    "09eae2d44779000d656b": "2026-12-09T22:32:59Z",
-    "d54afb2bde5d3a63f342": "2026-12-09T22:33:34Z",
-    "bdbd6d514557ca132a0f": "2026-12-09T22:33:51Z",
+    "a74e87384e74a13b2bea": "2026-12-20T11:05:56Z",
+    "8a09de2df148e2a73106": "2026-12-20T11:05:56Z",
+    "a0914a53f99d16d31d18": "2026-12-20T11:05:56Z",
+    "9cb22f2b11858afe5451": "2026-12-20T11:06:12Z",
+    "55461ed89694322746cf": "2026-12-20T11:06:12Z",
+    "ba2f0cfb3845905fbf09": "2026-12-20T11:06:12Z",
+    "79c4e81acdc8ba86258c": "2026-12-20T11:06:57Z",
+    "125638cc743ad13349fb": "2026-12-20T11:07:20Z",
+    "7085236fd98e8e445f4c": "2026-12-20T11:07:20Z",
+    "fe08ab36fe718f56c114": "2026-12-20T11:07:20Z",
+    "117099cfaf5145e5ae76": "2026-12-20T11:07:40Z",
+    "8801ad3fb3933778c72b": "2026-12-20T11:07:40Z",
+    "2da405162c716785d98e": "2026-12-20T11:07:40Z",
+    "2a6401f972a6d702ca23": "2026-12-20T11:08:06Z",
+    "eaee71732501f14da5ae": "2026-12-20T11:08:41Z",
+    "7fef55821a5378ec2236": "2026-12-20T11:08:41Z",
+    "bb994e742878bb51de01": "2026-12-20T11:08:41Z",
+    "00a0e6756fa470a5efc5": "2026-12-20T11:09:06Z",
+    "a39888cb5f930ceb7137": "2026-12-20T11:09:06Z",
+    "5f68873a019b695aee3a": "2026-12-20T11:09:06Z",
+    "9c3cb539fe8640708b29": "2026-12-20T11:09:33Z",
+    "2b8d6b85ce425bbf4958": "2026-12-20T11:10:01Z",
+    "cf7f2a63852bc990cd7f": "2026-12-20T11:10:01Z",
+    "6c393901b28d9cab644a": "2026-12-20T11:10:01Z",
+    "392d8002c5c0433230cf": "2026-12-20T11:10:25Z",
+    "f19acb09daa92bd512c1": "2026-12-20T11:10:25Z",
+    "c58d4d805cbf298f751c": "2026-12-20T11:10:25Z",
+    "139f238543a26570e0b5": "2026-12-20T11:11:31Z",
+    "239d1ed4c182b3a90922": "2026-12-20T11:11:57Z",
+    "546d5f4e44024dd2c0cb": "2026-12-20T11:11:57Z",
+    "d0353b3e9a191ce9f9b8": "2026-12-20T11:11:57Z",
+    "c9d2a67fe7eb9c3638f2": "2026-12-20T11:12:09Z",
+    "7a6ed143bd1418f22dfa": "2026-12-20T11:12:09Z",
+    "87f8d05a241ee045324e": "2026-12-20T11:12:36Z",
+    "e394abb2afd40a2d3238": "2026-12-20T11:13:00Z",
+    "641c4ff1fbd0c7c7c292": "2026-12-20T11:13:46Z",
+    "31da626ea61c7ab1cd7f": "2026-12-20T11:14:11Z",
+    "7e0223bea0b5254c8457": "2026-12-20T11:14:36Z",
+    "7ac54d86f874fda9f491": "2026-12-20T11:15:03Z",
     "ff132b97c3e4d29e6eaf": "2026-12-11T03:56:44Z",
     "225b1084e23ab0b0b3e5": "2026-12-11T03:57:16Z",
     "42d597a4b2c3a61fdf34": "2026-12-11T03:57:16Z",
@@ -990,9 +1016,75 @@
     "85420bb7bcee18f417d9": "2026-12-19T22:33:36Z",
     "c37a02b062aafa363a57": "2026-12-19T22:34:26Z",
     "462ab699a317f6854d1d": "2026-12-19T22:34:54Z",
-    "9a44a49488105d13e498": "2026-12-19T22:35:12Z"
+    "9a44a49488105d13e498": "2026-12-19T22:35:12Z",
+    "24258d3d619306b71ac3": "2026-12-20T13:15:11Z",
+    "80383888777f6a3619f9": "2026-12-20T13:15:11Z",
+    "72bc955240ec1394b47e": "2026-12-20T13:15:11Z",
+    "0b43266fb90a2e0a377b": "2026-12-20T13:15:38Z",
+    "536e58bcc261fe919a9d": "2026-12-20T13:15:38Z",
+    "91de1c312cd86830c4d3": "2026-12-20T13:15:38Z",
+    "2cad5a466830e4c733cd": "2026-12-20T13:16:06Z",
+    "a0ea17b52f02af9c5a90": "2026-12-20T13:17:28Z",
+    "dc69c131a157a62e24aa": "2026-12-20T13:17:28Z",
+    "52b074921fefff6b6b10": "2026-12-20T13:17:28Z",
+    "a414e6aad96e46c7889e": "2026-12-20T13:17:56Z",
+    "65550bb358ff2d3d10e3": "2026-12-20T13:17:56Z",
+    "c804635d7e88fdeb5edd": "2026-12-20T13:17:56Z",
+    "d242aedd903cabb03a3e": "2026-12-20T13:18:44Z",
+    "deca673c011378642cf7": "2026-12-20T13:19:16Z",
+    "3531da2f2a3b3b1c1c2e": "2026-12-20T13:19:16Z",
+    "8487c35db1bcfb4ead5a": "2026-12-20T13:19:16Z",
+    "6e25f03fcc63be61ac07": "2026-12-20T13:20:05Z",
+    "9e95e5d10db6bf6f7edf": "2026-12-20T13:20:05Z",
+    "77abb27129a63aba52ca": "2026-12-20T13:20:05Z",
+    "0cf6d6147ca3a4db7f03": "2026-12-20T13:20:28Z",
+    "7dd793f09cfa8f437f8b": "2026-12-20T13:20:52Z",
+    "3260b92c75b095922323": "2026-12-20T13:20:52Z",
+    "68cb6e028382dc38f85e": "2026-12-20T13:20:52Z",
+    "40523d1887a2cec1dd60": "2026-12-20T13:21:00Z",
+    "8a262bfebd317b6e26e4": "2026-12-20T13:21:37Z",
+    "aeb00560d218f7cab4ea": "2026-12-20T13:22:08Z",
+    "fc1277281e80908c56d9": "2026-12-20T13:22:39Z",
+    "4377e06b3464b63f5d31": "2026-12-20T13:23:25Z",
+    "e0a2472e6247fc326b21": "2026-12-20T13:23:58Z",
+    "f322b536756419ca0b22": "2026-12-20T13:25:37Z",
+    "abe91104629af0768e45": "2026-12-20T13:26:03Z",
+    "ed995f367e3d9d5735f3": "2026-12-20T13:26:32Z",
+    "04704e4c23b57a93042f": "2026-12-20T13:27:17Z"
   },
   "sources": {
+    "twitch-clip:AmusedTastyYogurtSoBayed-c2JvViCFKfrYdTUQ": {
+      "key": "twitch-clip:AmusedTastyYogurtSoBayed-c2JvViCFKfrYdTUQ",
+      "url": "https://clips.twitch.tv/AmusedTastyYogurtSoBayed-c2JvViCFKfrYdTUQ",
+      "platform": "twitch-clip",
+      "title": "Watch my do a wheelie",
+      "creator": "Patty",
+      "duration": 30.0,
+      "views": 7,
+      "published": "2026-12-20T10:44:25Z",
+      "rights": "unspecified",
+      "anchors": [],
+      "parent": "twitch-vod:2963730503",
+      "parent_offset": 22318.0,
+      "recording": false,
+      "recorded": "2026-12-20T10:44:06Z"
+    },
+    "twitch-clip:ArborealInterestingOxCoolStoryBob-0wegWWfuscWuqUKB": {
+      "key": "twitch-clip:ArborealInterestingOxCoolStoryBob-0wegWWfuscWuqUKB",
+      "url": "https://clips.twitch.tv/ArborealInterestingOxCoolStoryBob-0wegWWfuscWuqUKB",
+      "platform": "twitch-clip",
+      "title": "bicycle tricks",
+      "creator": "Bebahan",
+      "duration": 30.0,
+      "views": 1,
+      "published": "2026-12-20T13:09:41Z",
+      "rights": "unspecified",
+      "anchors": [],
+      "parent": "twitch-vod:2963851964",
+      "parent_offset": 14988.0,
+      "recording": false,
+      "recorded": "2026-12-20T13:08:07Z"
+    },
     "twitch-clip:BlindingProtectiveOkapiBleedPurple-N66JI6pnbfm8xiFv": {
       "key": "twitch-clip:BlindingProtectiveOkapiBleedPurple-N66JI6pnbfm8xiFv",
       "url": "https://clips.twitch.tv/BlindingProtectiveOkapiBleedPurple-N66JI6pnbfm8xiFv",
@@ -1344,64 +1436,6 @@
       "parent_offset": 13021.0,
       "recording": false,
       "recorded": "2026-12-07T14:01:32Z"
-    },
-    "twitch-vod:2943798171": {
-      "key": "twitch-vod:2943798171",
-      "url": "https://www.twitch.tv/videos/2943798171",
-      "platform": "twitch-vod",
-      "title": "🚨[DROPS ON] CHAPTER 2 | GTA 6 IS BACKKKKK",
-      "creator": "parkenharbor",
-      "duration": 26217.0,
-      "views": 47000,
-      "published": "2026-11-29T00:03:35Z",
-      "rights": "unspecified",
-      "anchors": [
-        14730.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2943959037": {
-      "key": "twitch-vod:2943959037",
-      "url": "https://www.twitch.tv/videos/2943959037",
-      "platform": "twitch-vod",
-      "title": "Gta 6",
-      "creator": "moistcr1tikal",
-      "duration": 9021.0,
-      "views": 88971,
-      "published": "2026-11-29T03:16:04Z",
-      "rights": "unspecified",
-      "anchors": [
-        5185.0,
-        3692.0,
-        7453.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2943960791": {
-      "key": "twitch-vod:2943960791",
-      "url": "https://www.twitch.tv/videos/2943960791",
-      "platform": "twitch-vod",
-      "title": "[!Drops] PS5 Pro 🔥 GTA 6 Chapter 4 🌴 No Spoilers Please!! [289/300 !partnerplus] !passes",
-      "creator": "PaigeTheWitch",
-      "duration": 26403.0,
-      "views": 35057,
-      "published": "2026-11-29T03:18:30Z",
-      "rights": "unspecified",
-      "anchors": [
-        3815.0,
-        11631.0,
-        10472.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
     },
     "twitch-vod:2944331680": {
       "key": "twitch-vod:2944331680",
@@ -2504,6 +2538,24 @@
       "recording": false,
       "recorded": ""
     },
+    "twitch-vod:2962798252": {
+      "key": "twitch-vod:2962798252",
+      "url": "https://www.twitch.tv/videos/2962798252",
+      "platform": "twitch-vod",
+      "title": "❗MAIN ❗MISSION ❗DAY❗ GTA VI ❄️ [Chapter 3 still.....]⛄⛄⛄",
+      "creator": "Peter",
+      "duration": 40970.0,
+      "views": 65649,
+      "published": "2026-12-19T05:12:23Z",
+      "rights": "unspecified",
+      "anchors": [
+        23184.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
     "twitch-vod:2962887009": {
       "key": "twitch-vod:2962887009",
       "url": "https://www.twitch.tv/videos/2962887009",
@@ -2516,6 +2568,64 @@
       "rights": "unspecified",
       "anchors": [
         6652.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2962958627": {
+      "key": "twitch-vod:2962958627",
+      "url": "https://www.twitch.tv/videos/2962958627",
+      "platform": "twitch-vod",
+      "title": "Je reste enfermé le temps que je n'ai pas PLATINE GTA VI ! (JOUR 3)",
+      "creator": "Michou",
+      "duration": 81891.0,
+      "views": 608941,
+      "published": "2026-12-19T11:20:45Z",
+      "rights": "unspecified",
+      "anchors": [
+        31198.0,
+        13924.0,
+        32332.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2963137511": {
+      "key": "twitch-vod:2963137511",
+      "url": "https://www.twitch.tv/videos/2963137511",
+      "platform": "twitch-vod",
+      "title": "SATURDAY GAMING - I got GTA VI for Christmas (technically it's Tenebrae Lux)",
+      "creator": "BarbarousKing",
+      "duration": 37360.0,
+      "views": 66043,
+      "published": "2026-12-19T16:01:16Z",
+      "rights": "unspecified",
+      "anchors": [
+        7793.0,
+        3470.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2963171865": {
+      "key": "twitch-vod:2963171865",
+      "url": "https://www.twitch.tv/videos/2963171865",
+      "platform": "twitch-vod",
+      "title": "BONJOUR C'EST GTA VI ON APPROCHE DE LA FIN OULALALALALALALALA (-35% sur les subs offerts avant la fin de l'année !!!!!!!! UNE AFFAIRE !!!!!)",
+      "creator": "AntoineDaniel",
+      "duration": 23742.0,
+      "views": 78398,
+      "published": "2026-12-19T16:46:03Z",
+      "rights": "unspecified",
+      "anchors": [
+        6224.0,
+        7529.0
       ],
       "parent": "",
       "parent_offset": null,
@@ -2761,6 +2871,56 @@
       "alternate_cuts": []
     },
     {
+      "id": "cb7da0e8735a1b1d6068",
+      "span": {
+        "source": "twitch-vod:2963171865",
+        "start": 7499.0,
+        "end": 7530.0
+      },
+      "theme": "mission",
+      "hook": "The money counter begins rapidly incrementing on the buckme app screen.",
+      "setup": "The player initiates a large money transfer to hit the family savings objective.",
+      "payoff": "The transfer finishes successfully, displaying 'Virement terminé' and reaching the 1,000,000 dollar milestone.",
+      "evidence": "The phone screen shows numbers rolling up from 100 dollars past 300,000 dollars until reaching the maximum 400,000 dollar goal.",
+      "score": 88.5,
+      "fingerprint": "85c303230303c3c2.85c20323030383c2.85c30323030383c2",
+      "gta_vi_evidence": "In-game smartphone banking app 'buckme' with French UI text and Grand Theft Auto VI currency formatting.",
+      "alternate_cuts": [
+        {
+          "span": {
+            "source": "twitch-vod:2963171865",
+            "start": 7490.0,
+            "end": 7530.0
+          },
+          "theme": "mission",
+          "hook": "Jason says 'Là, on cause, bébé !' while opening the buckme banking app on his phone.",
+          "setup": "Jason opens the buckme app on his phone to make a financial transfer toward the 1,000,000 dollar family savings goal.",
+          "payoff": "The transfer completes, hitting the one million dollar objective with a confirmation screen and an excited reaction from the streamer.",
+          "evidence": "The smartphone screen displays the buckme premium banking interface with checking account and family savings accounts, incrementing rapidly up to 400,000 dollars.",
+          "score": 84.25,
+          "fingerprint": "85c303230303c3c2.85c20323030383c2.85c30323030383c2",
+          "gta_vi_evidence": "The smartphone app interface, character models, and dialogue match confirmed Grand Theft Auto VI gameplay in Vice City.",
+          "alternate_cuts": []
+        },
+        {
+          "span": {
+            "source": "twitch-vod:2963171865",
+            "start": 7509.0,
+            "end": 7530.0
+          },
+          "theme": "mission",
+          "hook": "The counter speeds up significantly through tens of thousands of dollars.",
+          "setup": "The money transfer accelerates rapidly toward the target amount.",
+          "payoff": "The counter hits the 400,000 dollar maximum, finishing the transfer and triggering a celebratory reaction.",
+          "evidence": "The digital counter on the phone screen rapidly climbs past hundreds of thousands of dollars.",
+          "score": 83.25,
+          "fingerprint": "85c303230303c3c2.85c20323030383c2.85c30323030383c2",
+          "gta_vi_evidence": "Gameplay interface of the buckme mobile banking app showing Grand Theft Auto VI financial transactions.",
+          "alternate_cuts": []
+        }
+      ]
+    },
+    {
       "id": "782bc703245bbdae8546",
       "span": {
         "source": "twitch-vod:2958274970",
@@ -2792,23 +2952,6 @@
       "score": 87.5,
       "fingerprint": "ec7d7dfcdc5c4c68.ee7d7dbc5c4c6c64.6e7d7dfc5c5c6ce4",
       "gta_vi_evidence": "Jason and Lucia are seen in the apartment interior during confirmed GTA VI cinematic gameplay.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "a2d442dece3fb684f83f",
-      "span": {
-        "source": "twitch-vod:2943959037",
-        "start": 5142.5,
-        "end": 5161.0
-      },
-      "theme": "comedy",
-      "hook": "Andres rants angrily about Donatello Lambrini taking his spot.",
-      "setup": "Andres sits in the VIP area and complains about the situation.",
-      "payoff": "Andres yells 'Donatello Lambrini stole my girls and he's got my fucking table!' before breaking down in frustration.",
-      "evidence": "Andres rants about Donatello Lambrini stealing his table and girls.",
-      "score": 87.5,
-      "fingerprint": "f3e3a3b1b1f19513.e3e6a4a1a1a5938b.e3e3a9a9b1b19303",
-      "gta_vi_evidence": "The in-engine cutscene style and dialogue confirm Grand Theft Auto VI content.",
       "alternate_cuts": []
     },
     {
@@ -3202,23 +3345,6 @@
       ]
     },
     {
-      "id": "a4bff93fa35300f26c5d",
-      "span": {
-        "source": "twitch-vod:2943960791",
-        "start": 3757.0,
-        "end": 3784.0
-      },
-      "theme": "comedy",
-      "hook": "An NPC screams from inside a storm drain right next to Lucia.",
-      "setup": "Lucia stands near a sidewalk drain while a voice yells up from underground.",
-      "payoff": "The NPC rants wildly about DNA and lizard conspiracy theorists, prompting the streamer to laugh.",
-      "evidence": "An NPC in the storm drain shouts insults about DNA and lizard conspiracy theorists while the streamer laughs.",
-      "score": 85.5,
-      "fingerprint": "2397cfd291955ddd.2217cfd291955ddd.2217cfd291955ddd",
-      "gta_vi_evidence": "Grand Theft Auto VI gameplay featuring Lucia and dialogue from a storm drain NPC.",
-      "alternate_cuts": []
-    },
-    {
       "id": "45b6a0f2d08eb7ec85dd",
       "span": {
         "source": "twitch-clip:PeppyTiredCobblerRaccAttack-7rPe8CryAKVl7ub4",
@@ -3354,23 +3480,6 @@
       ]
     },
     {
-      "id": "4b744dea0851d6b21958",
-      "span": {
-        "source": "twitch-vod:2943959037",
-        "start": 5246.0,
-        "end": 5269.5
-      },
-      "theme": "mission",
-      "hook": "The player navigates a crowded neon-lit nightclub filled with dancing patrons.",
-      "setup": "The player walks past security guards and through the club toward a seated contact named Andrés.",
-      "payoff": "Andrés turns to the player and complains, 'Guy's a fuckin' asshole, bro.'",
-      "evidence": "The player walks through the packed nightclub interior and approaches Andrés sitting on a couch.",
-      "score": 84.67,
-      "fingerprint": "816161c4c4ccccc2.802cae2ccdc06000.48626363e3ec4603",
-      "gta_vi_evidence": "UI prompt displays Return to Andrés in the corner during the nightclub sequence.",
-      "alternate_cuts": []
-    },
-    {
       "id": "362ea822be94cf05e230",
       "span": {
         "source": "twitch-vod:2951339405",
@@ -3402,23 +3511,6 @@
       "score": 84.5,
       "fingerprint": "c6862c28294dcdcd.cacd8ea6a786e6a6.9096952323e3c305",
       "gta_vi_evidence": "Jason and Lucia are seen conversing and interacting in the motel interior from GTA VI leaks.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "9206a8cb7483fca8686e",
-      "span": {
-        "source": "twitch-vod:2943798171",
-        "start": 14695.0,
-        "end": 14712.5
-      },
-      "theme": "discovery",
-      "hook": "Lucia enters the bathroom and turns on the shower while Jason is sitting nearby.",
-      "setup": "Lucia enters the shower stall and begins washing up while Jason approaches.",
-      "payoff": "Jason suddenly steps into the shower with Lucia, surprising her and the streamer.",
-      "evidence": "Jason walks into the shower stall fully clothed and joins Lucia under the water stream.",
-      "score": 84.25,
-      "fingerprint": "949099919cc6e4e6.fcfc7031397c7cfc.78f8f131397878f8",
-      "gta_vi_evidence": "Grand Theft Auto VI protagonists Lucia and Jason interact in the motel bathroom.",
       "alternate_cuts": []
     },
     {
@@ -3660,6 +3752,40 @@
       "alternate_cuts": []
     },
     {
+      "id": "30580aad5d9ee0bf0f41",
+      "span": {
+        "source": "twitch-clip:ArborealInterestingOxCoolStoryBob-0wegWWfuscWuqUKB",
+        "start": 9.5,
+        "end": 19.5
+      },
+      "theme": "stunt",
+      "hook": "The player pops a wheelie on the bicycle in the middle of traffic.",
+      "setup": "The character rides the bicycle down the road while maintaining a front-wheel balance stunt.",
+      "payoff": "The character loses control of the bicycle during the wheelie and crashes violently into the pavement.",
+      "evidence": "The video shows the female avatar riding a bicycle, balancing on the rear wheel, and wiping out completely at the intersection.",
+      "score": 83.75,
+      "fingerprint": "e489892935b556c6.0101970e66b737b3.ec1eed2408a5e361",
+      "gta_vi_evidence": "The UI elements including the 'GUN HEAT LEVEL' and mini-map match authentic Grand Theft Auto VI game footage.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "aab7f3463f8961d71a8a",
+      "span": {
+        "source": "twitch-clip:AmusedTastyYogurtSoBayed-c2JvViCFKfrYdTUQ",
+        "start": 8.0,
+        "end": 21.0
+      },
+      "theme": "stunt",
+      "hook": "The player mounts the bicycle next to the crash site.",
+      "setup": "The player gets on the bike and navigates past the overturned truck and barrier.",
+      "payoff": "The player successfully threads the bicycle through the chaotic intersection and wreckage.",
+      "evidence": "The player mounts the bicycle at 08.00 seconds and rides through the crash scene until stopping at 21.00 seconds.",
+      "score": 83.75,
+      "fingerprint": "0e8d8c1058107112.666c4116920cd9d2.9f9b1b4c1c3d75f2",
+      "gta_vi_evidence": "The scene displays authentic GTA VI graphics, UI mini-map, and character assets in a Florida-themed setting.",
+      "alternate_cuts": []
+    },
+    {
       "id": "c5dd6012ded3bb0b4499",
       "span": {
         "source": "twitch-vod:2951235105",
@@ -3812,6 +3938,56 @@
       "alternate_cuts": []
     },
     {
+      "id": "52f498c86c9b22d6a9f0",
+      "span": {
+        "source": "twitch-vod:2962798252",
+        "start": 23129.0,
+        "end": 23149.0
+      },
+      "theme": "driving",
+      "hook": "The convertible drifts wildly across lanes of highway traffic.",
+      "setup": "The player maneuvers the damaged vehicle through freeway traffic.",
+      "payoff": "The car clips the edge of a concrete barrier, smoking and sparking as it scrapes along the highway infrastructure.",
+      "evidence": "The red convertible skids down the highway, clipping a barrier with smoke and sparks at 30 seconds.",
+      "score": 82.75,
+      "fingerprint": "0d8f6d6f8d8f8f4e.31091d1f9f9f8f06.0d8f4b1b1b09a380",
+      "gta_vi_evidence": "Highway signs for Leonard County and Vio Beach are visible during the sequence.",
+      "alternate_cuts": [
+        {
+          "span": {
+            "source": "twitch-vod:2962798252",
+            "start": 23131.0,
+            "end": 23149.0
+          },
+          "theme": "driving",
+          "hook": "Smoke billows from the back tires as the red convertible speeds on the highway.",
+          "setup": "The car continues its reckless drive past tanker trucks and construction barrels.",
+          "payoff": "The car scrapes against the concrete highway divider with visible sparks and smoke.",
+          "evidence": "Rear tires smoking, the car sideswipes the barrier around 30 seconds.",
+          "score": 79.75,
+          "fingerprint": "0d8f6d6f8d8f8f4e.31091d1f9f9f8f06.0d8f4b1b1b09a380",
+          "gta_vi_evidence": "The distinctive Vice City style highway environment and character models confirm GTA VI.",
+          "alternate_cuts": []
+        },
+        {
+          "span": {
+            "source": "twitch-vod:2962798252",
+            "start": 23138.0,
+            "end": 23149.0
+          },
+          "theme": "driving",
+          "hook": "An elevated highway perspective shows the convertible drifting around an interchange.",
+          "setup": "The camera pulls back to view the car navigating the elevated expressway.",
+          "payoff": "The car grinds against the side barrier, sending up smoke and debris.",
+          "evidence": "High-angle view transitions to close-up as the vehicle impacts the highway barrier at 30 seconds.",
+          "score": 79.5,
+          "fingerprint": "0d8f6d6f8d8f8f4e.31091d1f9f9f8f06.0d8f4b1b1b09a380",
+          "gta_vi_evidence": "The realistic physics and HD graphics match leaked and official GTA VI material.",
+          "alternate_cuts": []
+        }
+      ]
+    },
+    {
       "id": "e2fba127be52fa512dfe",
       "span": {
         "source": "twitch-vod:2958213987",
@@ -3894,6 +4070,23 @@
       "score": 82.25,
       "fingerprint": "48c88888696161e9.45b98d9949e4a465.17173732626e6666",
       "gta_vi_evidence": "On-screen HUD prompts show 'HANG OUT' and the name 'JASON' as the character perspective shifts.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "0cc6978d9f19cd04a670",
+      "span": {
+        "source": "twitch-vod:2963137511",
+        "start": 3415.0,
+        "end": 3430.0
+      },
+      "theme": "driving",
+      "hook": "Jason walks up to the rusty pickup truck as dialogue continues in the parking lot.",
+      "setup": "Jason approaches the vehicle and gets inside the driver's seat.",
+      "payoff": "The truck successfully starts up and pulls out onto the dark street while character dialogue plays.",
+      "evidence": "Jason enters the vehicle and drives out of the parking lot toward the road.",
+      "score": 82.0,
+      "fingerprint": "c0c8d61a18524000.c0c840302878420c.c4c0c0c9e1404008",
+      "gta_vi_evidence": "The interface displays 'Drive to Cal's house' and the mini-map as the truck maneuvers out onto the road.",
       "alternate_cuts": []
     },
     {
@@ -4217,6 +4410,23 @@
       "score": 79.67,
       "fingerprint": "c32b77a38d048e87.c32b67a38d048e87.c72b67b38d0c8e97",
       "gta_vi_evidence": "Grand Theft Auto VI style traffic and character animations visible.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "1b7f1b36695ecc47634b",
+      "span": {
+        "source": "twitch-vod:2962958627",
+        "start": 31179.333,
+        "end": 31209.003
+      },
+      "theme": "podcast",
+      "hook": "Discussing Xbav finishing the game and comparing completion stats.",
+      "setup": "The speakers discuss whether finishing certain games like GTA VI is difficult in France.",
+      "payoff": "They compare completion rates and debate who has truly finished everything.",
+      "evidence": "Speakers debate completion statistics and achievements for GTA VI.",
+      "score": 79.0,
+      "fingerprint": "1f2b2f3b2d7b79f3.1f2b2f3b357373d3.96de9e9856567636",
+      "gta_vi_evidence": "Speakers discuss trophies and platinum completion in French while referencing game progress.",
       "alternate_cuts": []
     },
     {
