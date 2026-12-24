@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T23:08:32Z",
+  "generated_at": "2026-12-24T17:41:20Z",
   "scanned": {
     "005ecc6521084e08673d": "2026-12-14T23:00:26Z",
     "7aefa849ad9182f4c9ac": "2026-12-14T23:00:26Z",
@@ -669,49 +669,49 @@
     "57feed4157f0f0fe7934": "2026-12-23T22:12:12Z",
     "8a08fc97a9ccf9ba44f6": "2026-12-23T22:12:12Z",
     "c1a29ecdae4eb45e898a": "2026-12-23T22:12:42Z",
-    "b8af0b5a753a57d321a1": "2026-12-14T06:50:48Z",
-    "129089ff4e7ee67f6bf8": "2026-12-14T06:50:48Z",
-    "bf80df3382b8815e0843": "2026-12-14T06:50:48Z",
-    "58c3f6722c766bc46a0b": "2026-12-14T06:51:18Z",
-    "8f6a40dda159b8c5f411": "2026-12-14T06:51:18Z",
-    "7e91c588a10cfc9e56a1": "2026-12-14T06:51:18Z",
-    "b0434fd07f3b7b044643": "2026-12-14T06:51:49Z",
-    "6e3e790f13eb0fcd7a61": "2026-12-14T06:52:11Z",
-    "501732dce1aa784967be": "2026-12-14T06:52:11Z",
-    "8196e23975a1d2cd1c7a": "2026-12-14T06:52:11Z",
-    "480f16af79bca0242666": "2026-12-14T06:52:45Z",
-    "754b229234aeb5dc16a5": "2026-12-14T06:52:45Z",
-    "6ab8c92042901adc6fb7": "2026-12-14T06:52:45Z",
-    "ff022b08b10cdae87f0e": "2026-12-14T06:53:24Z",
-    "75d5128e56bec371b2dd": "2026-12-14T06:53:50Z",
-    "7cdf220c541d18dafdae": "2026-12-14T06:53:50Z",
-    "76bda34175b80501a9b4": "2026-12-14T06:53:50Z",
-    "ec44efcc98906debdece": "2026-12-14T06:54:19Z",
-    "eb6ea0b6fef0edddf851": "2026-12-14T06:54:19Z",
-    "3eb3b962861a88dca703": "2026-12-14T06:55:03Z",
-    "a4619344f84c562bb176": "2026-12-14T06:55:56Z",
-    "9700eb1ffeadd52334e7": "2026-12-14T06:55:56Z",
-    "8ec0d7ca43d6224efaef": "2026-12-14T06:55:56Z",
-    "cdaef0331a2c81741e4b": "2026-12-14T06:56:25Z",
-    "74276a0c493b4c5e0ae1": "2026-12-14T06:56:25Z",
-    "d19ef56ead01d50ec240": "2026-12-14T06:56:25Z",
-    "18133036747a1f9d11a6": "2026-12-14T06:56:54Z",
-    "91cbc7e9f57e6e1dfec1": "2026-12-14T06:57:34Z",
-    "00f602958f41251e7690": "2026-12-14T06:57:53Z",
-    "bfa0cc20cef8e144d591": "2026-12-14T06:57:53Z",
-    "38fcc0fba7cca4ffb0b0": "2026-12-14T06:58:51Z",
-    "6398ea1a340462393ca1": "2026-12-14T07:00:20Z",
-    "b5fdc878c78b7700ff7f": "2026-12-14T07:00:20Z",
-    "689690dc62e17b42a0ae": "2026-12-14T07:00:20Z",
-    "884f8137de0446646456": "2026-12-14T07:00:44Z",
-    "16bca46607d7de1d1a94": "2026-12-14T07:00:44Z",
-    "1f04524dd001d9244ac3": "2026-12-14T07:00:44Z",
-    "c8888d5837092a08cafd": "2026-12-14T07:01:03Z",
-    "2220c7ccf2fb9f0b7c79": "2026-12-14T07:01:35Z",
-    "9eaadbcbf02d19297705": "2026-12-14T07:01:35Z",
-    "70d4d714c28357108b26": "2026-12-14T07:01:35Z",
-    "db4bdf6ee42ee7971af3": "2026-12-14T07:02:02Z",
-    "65a7339d372a18dfe85c": "2026-12-14T07:02:02Z",
+    "22ef6c216beaf7b2c29e": "2026-12-24T12:39:55Z",
+    "188efcae5dfbb7b4d090": "2026-12-24T12:39:55Z",
+    "709dd8619191af417c3c": "2026-12-24T12:39:55Z",
+    "bd94356cd079ecf5439d": "2026-12-24T12:40:29Z",
+    "0f43ea75c8dad87f1625": "2026-12-24T12:40:29Z",
+    "f7968da9d25fea16460b": "2026-12-24T12:40:29Z",
+    "a9cbba99b80531d3d58c": "2026-12-24T12:40:59Z",
+    "c75e58e7e27a8e18e033": "2026-12-24T12:41:45Z",
+    "fe751ff000b06f6d7591": "2026-12-24T12:41:45Z",
+    "8744904ed146d4bd2865": "2026-12-24T12:41:45Z",
+    "7abc0b6586ba52e1d2dc": "2026-12-24T12:42:09Z",
+    "8b38b7185b3499f23cc7": "2026-12-24T12:42:09Z",
+    "58f78999d0e2aea2effa": "2026-12-24T12:42:09Z",
+    "320082eb35355e93b94f": "2026-12-24T12:42:38Z",
+    "3594dd0750dc423aee3b": "2026-12-24T12:43:06Z",
+    "6bbe075f6b6f5ad82b39": "2026-12-24T12:43:06Z",
+    "c8a8fd007a7891531c4f": "2026-12-24T12:43:06Z",
+    "e7ae45f39dc2743bb1c8": "2026-12-24T12:43:34Z",
+    "bbe259bd736aeaf69feb": "2026-12-24T12:43:34Z",
+    "4d23273bf68ee3017576": "2026-12-24T12:43:34Z",
+    "23e334be442e3859fad6": "2026-12-24T12:44:27Z",
+    "755723ddba3ca70bda0e": "2026-12-24T12:45:01Z",
+    "104d53077e040e70e90d": "2026-12-24T12:45:01Z",
+    "6eae6374796151d63b4c": "2026-12-24T12:45:01Z",
+    "2d318264cf0a5253606c": "2026-12-24T12:45:37Z",
+    "8497691ae91971aae9ab": "2026-12-24T12:45:37Z",
+    "f96d56bea260909db06a": "2026-12-24T12:45:37Z",
+    "5be52242ef6085875a3e": "2026-12-24T12:46:05Z",
+    "c64b407e3dbaedcecba3": "2026-12-24T12:46:46Z",
+    "38a05d218f91788e23cd": "2026-12-24T12:46:46Z",
+    "4712ae94722b6707e7a6": "2026-12-24T12:46:46Z",
+    "7e51e4db6de835033a61": "2026-12-24T12:47:09Z",
+    "05d478748317000a2100": "2026-12-24T12:47:09Z",
+    "d0f14c8a22d14d848a0a": "2026-12-24T12:47:09Z",
+    "61473f11a43a2fcf3e14": "2026-12-24T12:47:32Z",
+    "73963b2f061db962f8d2": "2026-12-24T12:47:54Z",
+    "da12e4fa7e9ce82e40ee": "2026-12-24T12:47:54Z",
+    "b0ab92ee2669f2e9abac": "2026-12-24T12:47:54Z",
+    "24908a492b5c9e20208b": "2026-12-24T12:48:15Z",
+    "e9dda28edf30896a28bc": "2026-12-24T12:48:15Z",
+    "937733c9f2f8be46078e": "2026-12-24T12:48:15Z",
+    "0a7fb1c6125def01ade0": "2026-12-24T12:50:52Z",
+    "5ef78df98c435c78a806": "2026-12-24T12:51:25Z",
     "f8adfda7ea67feb38b7d": "2026-12-15T03:31:58Z",
     "3802d9aced040bd99289": "2026-12-15T03:31:58Z",
     "ef7565e3a8bf5dfe6ecf": "2026-12-15T03:31:58Z",
@@ -1139,7 +1139,6 @@
     "9ee1fa8e2cec93e63e8f": "2026-12-23T18:04:14Z",
     "cb7a881cad3e66226283": "2026-12-23T18:05:04Z",
     "5b2b982a81b63a0d5487": "2026-12-23T18:05:39Z",
-    "bd94356cd079ecf5439d": "2026-12-23T22:51:53Z",
     "6ea96ce7dbc7890ceaab": "2026-12-23T22:51:53Z",
     "5cc07d3a78cfe91d90e8": "2026-12-23T22:51:53Z",
     "14edb6c1e42a58bca1e4": "2026-12-23T22:52:22Z",
@@ -1166,13 +1165,48 @@
     "51c15a8bcabef338b9a7": "2026-12-23T22:57:28Z",
     "112df3b564749515185e": "2026-12-23T22:57:50Z",
     "1be72c6d505e9a92bcac": "2026-12-23T22:58:12Z",
-    "61473f11a43a2fcf3e14": "2026-12-23T22:58:37Z",
     "f43c8c66ce5331e4767d": "2026-12-23T22:59:28Z",
     "fbdb3acb323fbe368a3c": "2026-12-23T22:59:56Z",
     "06af9820cd1a25744a26": "2026-12-23T23:00:29Z",
     "2d88241c2d1fb3ef748a": "2026-12-23T23:02:26Z",
     "6e439d742f493e616a91": "2026-12-23T23:04:10Z",
-    "4bace706a5aff56670c6": "2026-12-23T23:04:59Z"
+    "4bace706a5aff56670c6": "2026-12-23T23:04:59Z",
+    "00ff8bd9fcad7d4e4035": "2026-12-24T17:29:31Z",
+    "78ec0ecb400858be5fb4": "2026-12-24T17:29:31Z",
+    "0f09f1408fc5e8925769": "2026-12-24T17:29:31Z",
+    "fb7c2e680bcd3af6a361": "2026-12-24T17:29:53Z",
+    "4d22591b878d841f42c5": "2026-12-24T17:29:53Z",
+    "62f6568371cb231ee454": "2026-12-24T17:29:53Z",
+    "b13a2fde75b0e02100db": "2026-12-24T17:30:24Z",
+    "455385b35d56f0f68ec8": "2026-12-24T17:31:02Z",
+    "7f88eb34c9e87f1d9a57": "2026-12-24T17:31:02Z",
+    "530a4d834ac42fad99e8": "2026-12-24T17:31:02Z",
+    "474916d8d045dbbe29a5": "2026-12-24T17:31:23Z",
+    "74decbc4cbae12538488": "2026-12-24T17:31:23Z",
+    "d1e9d266227cac000196": "2026-12-24T17:31:23Z",
+    "279bc47ce7e246dbf2a3": "2026-12-24T17:31:59Z",
+    "1c4449814c3b6f931b4b": "2026-12-24T17:32:37Z",
+    "b2a44e1f8f06466b6ba9": "2026-12-24T17:32:37Z",
+    "0d1ec9c424b222de1fbd": "2026-12-24T17:32:37Z",
+    "f4fd9ffb43f6dac8c63e": "2026-12-24T17:33:04Z",
+    "a8d5b319585cf2b8a99c": "2026-12-24T17:33:04Z",
+    "8ddea9118d2555f255c8": "2026-12-24T17:33:04Z",
+    "b671ea5a32401023ef31": "2026-12-24T17:33:34Z",
+    "823890096a1fa4105463": "2026-12-24T17:34:11Z",
+    "7c8fdd5b8396e3c17f41": "2026-12-24T17:34:11Z",
+    "0351db03d64eef17e86a": "2026-12-24T17:34:11Z",
+    "e2dc72bd2e0453078152": "2026-12-24T17:34:43Z",
+    "bc760b0f6b5a6b7a9764": "2026-12-24T17:34:43Z",
+    "5748d30b4d0a3cdcbb8e": "2026-12-24T17:34:43Z",
+    "056e3dddc92d4fff7443": "2026-12-24T17:35:11Z",
+    "f1998e1944ecdd9a608f": "2026-12-24T17:35:46Z",
+    "487aa80b291c06b57a73": "2026-12-24T17:36:39Z",
+    "50fd94e09752e149151c": "2026-12-24T17:37:40Z",
+    "957b87a00d451b165730": "2026-12-24T17:38:09Z",
+    "1e09e867ba2266d793ab": "2026-12-24T17:38:33Z",
+    "8f1c4f6ca71207813b2f": "2026-12-24T17:39:21Z",
+    "788b27a65b27f86ea3b5": "2026-12-24T17:39:52Z",
+    "02aead6f5bf543bc38a6": "2026-12-24T17:40:25Z"
   },
   "sources": {
     "twitch-clip:AmusedTastyYogurtSoBayed-c2JvViCFKfrYdTUQ": {
@@ -1463,6 +1497,22 @@
       "recording": false,
       "recorded": "2026-12-19T07:49:27Z"
     },
+    "twitch-clip:RefinedHotLeopardRuleFive-DA42Rha-pOY232-b": {
+      "key": "twitch-clip:RefinedHotLeopardRuleFive-DA42Rha-pOY232-b",
+      "url": "https://clips.twitch.tv/RefinedHotLeopardRuleFive-DA42Rha-pOY232-b",
+      "platform": "twitch-clip",
+      "title": "Cecila Dondoca ja era ( F )",
+      "creator": "TvgNobrega",
+      "duration": 30.0,
+      "views": 592,
+      "published": "2026-12-23T13:40:23Z",
+      "rights": "unspecified",
+      "anchors": [],
+      "parent": "twitch-vod:2966717801",
+      "parent_offset": 2829.0,
+      "recording": false,
+      "recorded": "2026-12-23T13:39:19Z"
+    },
     "twitch-clip:RespectfulNastyAppleSoonerLater-QapJEjCUzM7tMVPu": {
       "key": "twitch-clip:RespectfulNastyAppleSoonerLater-QapJEjCUzM7tMVPu",
       "url": "https://clips.twitch.tv/RespectfulNastyAppleSoonerLater-QapJEjCUzM7tMVPu",
@@ -1494,22 +1544,6 @@
       "parent_offset": 3730.0,
       "recording": false,
       "recorded": "2026-12-06T03:26:46Z"
-    },
-    "twitch-clip:SpookyBigAlmondSMOrc-13c3-GrOcXCTOlBb": {
-      "key": "twitch-clip:SpookyBigAlmondSMOrc-13c3-GrOcXCTOlBb",
-      "url": "https://clips.twitch.tv/SpookyBigAlmondSMOrc-13c3-GrOcXCTOlBb",
-      "platform": "twitch-clip",
-      "title": "attempting to become a better driver and COMMITT CRIMEEEE | Live on !YouTube | @quarterjade247",
-      "creator": "QuarterJade",
-      "duration": 30.0,
-      "views": 105,
-      "published": "2026-12-03T05:10:18Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "twitch-vod:2947513571",
-      "parent_offset": 20607.0,
-      "recording": false,
-      "recorded": "2026-12-03T05:10:23Z"
     },
     "twitch-clip:SteamyCuriousChinchillaDxAbomb-C_nakJDiM9Y7tXPi": {
       "key": "twitch-clip:SteamyCuriousChinchillaDxAbomb-C_nakJDiM9Y7tXPi",
@@ -1574,42 +1608,6 @@
       "parent_offset": 13021.0,
       "recording": false,
       "recorded": "2026-12-07T14:01:32Z"
-    },
-    "twitch-vod:2947835902": {
-      "key": "twitch-vod:2947835902",
-      "url": "https://www.twitch.tv/videos/2947835902",
-      "platform": "twitch-vod",
-      "title": "GTA6 NACH 13 JAHREN STORY & EASTER EGGS !kaufland !prepmymeal !jackpot",
-      "creator": "MontanaBlack88",
-      "duration": 23130.0,
-      "views": 305325,
-      "published": "2026-12-03T07:57:33Z",
-      "rights": "unspecified",
-      "anchors": [
-        21854.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
-    },
-    "twitch-vod:2947921917": {
-      "key": "twitch-vod:2947921917",
-      "url": "https://www.twitch.tv/videos/2947921917",
-      "platform": "twitch-vod",
-      "title": "12/3 特殊イベントを発生させるのです！！【GTA6】",
-      "creator": "番田長助",
-      "duration": 21062.0,
-      "views": 103947,
-      "published": "2026-12-03T11:52:54Z",
-      "rights": "unspecified",
-      "anchors": [
-        14110.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
     },
     "twitch-vod:2948343508": {
       "key": "twitch-vod:2948343508",
@@ -2804,6 +2802,62 @@
       "parent_offset": null,
       "recording": false,
       "recorded": ""
+    },
+    "twitch-vod:2966476680": {
+      "key": "twitch-vod:2966476680",
+      "url": "https://www.twitch.tv/videos/2966476680",
+      "platform": "twitch-vod",
+      "title": "THE END OF MY LUCIA AND JASON....CHAPTER 5 | GTA6 | !sub !prime !discord !youtube",
+      "creator": "muvaellaivy",
+      "duration": 13045.0,
+      "views": 14778,
+      "published": "2026-12-23T03:49:29Z",
+      "rights": "unspecified",
+      "anchors": [
+        1741.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2966581902": {
+      "key": "twitch-vod:2966581902",
+      "url": "https://www.twitch.tv/videos/2966581902",
+      "platform": "twitch-vod",
+      "title": "🦩On cherche les flamants roses 🦩 ! Toujours pas fini le jeu… On valide des défis pour le PLATINE ! 💎 !miami",
+      "creator": "Sackzi",
+      "duration": 39115.0,
+      "views": 32621,
+      "published": "2026-12-23T07:27:59Z",
+      "rights": "unspecified",
+      "anchors": [
+        37628.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2966717801": {
+      "key": "twitch-vod:2966717801",
+      "url": "https://www.twitch.tv/videos/2966717801",
+      "platform": "twitch-vod",
+      "title": "GTA 6: Nóbrega & Amigos @drgstreamers @rangers @dt3sports @familiaaddams @gods_official @streamverso #noxon @dare_drop",
+      "creator": "TvgNobrega",
+      "duration": 18870.0,
+      "views": 1417,
+      "published": "2026-12-23T12:52:10Z",
+      "rights": "unspecified",
+      "anchors": [
+        15218.0,
+        8030.0,
+        8131.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
     }
   },
   "moments": [
@@ -3111,6 +3165,23 @@
       ]
     },
     {
+      "id": "7dbbd3e9cc11ecc615d9",
+      "span": {
+        "source": "twitch-vod:2966476680",
+        "start": 1686.0,
+        "end": 1726.0
+      },
+      "theme": "mission",
+      "hook": "Lucia and Jason maneuver through dense hedges while chatting about the owner and keys.",
+      "setup": "The two characters infiltrate a property at night, sneaking through foliage.",
+      "payoff": "They whisper anxiously in the bushes while security patrols nearby, culminating in a tense exchange about breathing and noise.",
+      "evidence": "Lucia and Jason whisper in the bushes near a mansion window while guards patrol.",
+      "score": 88.5,
+      "fingerprint": "c7070727e7e5e6e6.83038307279797a6.d89d7c64c98caa6c",
+      "gta_vi_evidence": "The graphical fidelity, Vice City architecture, radar HUD, and player interaction prompts ('SMOKE', 'DROP') match Grand Theft Auto VI.",
+      "alternate_cuts": []
+    },
+    {
       "id": "782bc703245bbdae8546",
       "span": {
         "source": "twitch-vod:2958274970",
@@ -3365,40 +3436,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "6e9fabd5f60d7cf7cd5a",
-      "span": {
-        "source": "twitch-vod:2947921917",
-        "start": 14111.0,
-        "end": 14121.0
-      },
-      "theme": "driving",
-      "hook": "A close-up menu view shows the player equipping body armor next to a red car.",
-      "setup": "The character puts on body armor and closes the menu.",
-      "payoff": "The player enters the red sedan, reverses out, and drives away under a highway overpass.",
-      "evidence": "Equipping body armor from the inventory and driving the red car away.",
-      "score": 86.5,
-      "fingerprint": "cc891f471717a9f0.903a18cffbf2f4f0.2f6caeacaebcc040",
-      "gta_vi_evidence": "Inventory wheel interface, character model, and vehicle UI showing 'Jason's Schafter S' in Japanese.",
-      "alternate_cuts": [
-        {
-          "span": {
-            "source": "twitch-vod:2947921917",
-            "start": 14109.0,
-            "end": 14121.0
-          },
-          "theme": "driving",
-          "hook": "The player walks toward a red sedan in a graffiti-covered parking lot.",
-          "setup": "The character equips body armor from the inventory menu and gets into the car.",
-          "payoff": "The player starts the red sedan, turns on the underglow lights, and drives out of the parking lot onto the street.",
-          "evidence": "Opening the weapon and item wheel, equipping body armor, getting into the red sedan, and driving off.",
-          "score": 85.75,
-          "fingerprint": "cc891f471717a9f0.903a18cffbf2f4f0.2f6caeacaebcc040",
-          "gta_vi_evidence": "Inventory wheel interface, character model, and vehicle UI showing 'Jason's Schafter S' in Japanese.",
-          "alternate_cuts": []
-        }
-      ]
-    },
-    {
       "id": "41ab06284e76c510a289",
       "span": {
         "source": "twitch-vod:2953060337",
@@ -3516,6 +3553,23 @@
           "alternate_cuts": []
         }
       ]
+    },
+    {
+      "id": "58a3ec089b93b2baeefe",
+      "span": {
+        "source": "twitch-clip:RefinedHotLeopardRuleFive-DA42Rha-pOY232-b",
+        "start": 0.0,
+        "end": 29.75
+      },
+      "theme": "mission",
+      "hook": "Uau, eles devem fazer isso só pra ela.",
+      "setup": "Lucia and another character examine an item in a studio-like room.",
+      "payoff": "A character shoots someone on the floor and claps, ending with a body in blood and a video call.",
+      "evidence": "Characters in conversation inside a studio room, followed by gunfire and a deceased body on the green screen floor.",
+      "score": 85.67,
+      "fingerprint": "03133313931393d3.010108181c0c1c18.0101190c1434d6ce",
+      "gta_vi_evidence": "The character models and cutscene match leaked Grand Theft Auto VI visual style and characters.",
+      "alternate_cuts": []
     },
     {
       "id": "45b6a0f2d08eb7ec85dd",
@@ -3942,40 +3996,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "5e7288cd2e270721d19e",
-      "span": {
-        "source": "twitch-clip:SpookyBigAlmondSMOrc-13c3-GrOcXCTOlBb",
-        "start": 17.5,
-        "end": 29.75
-      },
-      "theme": "mission",
-      "hook": "Jason unexpectedly enters the shower with Lucia.",
-      "setup": "Lucia is showering alone when Jason steps in behind her.",
-      "payoff": "Lucia turns around, embraces Jason, and they kiss in the shower.",
-      "evidence": "Jason joins Lucia in the shower and they embrace and kiss.",
-      "score": 84.0,
-      "fingerprint": "40e0e87969c98904.45e5e44e4e0f0f0f.46e6ea4bc3c7c9c9",
-      "gta_vi_evidence": "Grand Theft Auto VI protagonists Lucia and Jason showering together.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "2401f6bb8079d231ee54",
-      "span": {
-        "source": "twitch-vod:2947835902",
-        "start": 21820.0,
-        "end": 21848.0
-      },
-      "theme": "discovery",
-      "hook": "The player opens the weapon and phone camera interface by the pool.",
-      "setup": "The player walks around the villa pool area observing characters and pulls up the phone camera.",
-      "payoff": "The camera gallery reveals close-up shots of characters at the pool.",
-      "evidence": "The player uses the phone camera to zoom in on characters lounging by the pool.",
-      "score": 84.0,
-      "fingerprint": "b3b7d49efcbcfc7c.4ce0e0ca83bc1c74.c840d3b0c9cc4c0c",
-      "gta_vi_evidence": "German UI elements and HUD match leaked GTA VI gameplay features.",
-      "alternate_cuts": []
-    },
-    {
       "id": "9ef19b23c8ffa2bbd110",
       "span": {
         "source": "twitch-vod:2948343508",
@@ -4261,6 +4281,23 @@
       "score": 82.83,
       "fingerprint": "fbdbcecf4f531716.7637714961696962.dd8d32333357e5b7",
       "gta_vi_evidence": "Grand Theft Auto VI leaked footage showing Lucia and Jason outside the Velvet Palm Motel.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "d6347fa0fa13706ccfdf",
+      "span": {
+        "source": "twitch-vod:2966581902",
+        "start": 19721.5,
+        "end": 19734.5
+      },
+      "theme": "chase",
+      "hook": "Lucia sprints out of the lobby into the sunny street.",
+      "setup": "Lucia exits the Emerald hotel lobby and runs out onto Ocean Beach.",
+      "payoff": "Lucia jumps onto a purple motorcycle and rides away.",
+      "evidence": "Lucia runs past the lobby desk, heads out the glass doors, and hijacks a motorcycle on the street.",
+      "score": 82.83,
+      "fingerprint": "a7c74f0d67b22327.0b8a92faea6a63c4.2c6c69f3614872b4",
+      "gta_vi_evidence": "Ocean Beach street layout and minimap matching GTA VI leaked footage.",
       "alternate_cuts": []
     },
     {
