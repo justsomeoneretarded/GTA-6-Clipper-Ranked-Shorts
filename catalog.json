@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T00:24:20Z",
+  "generated_at": "2026-12-31T15:25:49Z",
   "scanned": {
     "34c5c1c1c26b91b6fa28": "2026-12-21T23:42:27Z",
     "de5f0edb18120610aab0": "2026-12-21T23:42:27Z",
@@ -714,6 +714,48 @@
     "04342604edbf149930a1": "2026-12-30T23:01:14Z",
     "af4d57b3e9e7363b15c7": "2026-12-30T23:01:54Z",
     "9334f5a04a0bf2ca0886": "2026-12-30T23:02:41Z",
+    "93f2bd09169b38bd7939": "2026-12-31T13:19:10Z",
+    "e57c84d90bf3f6f41ce1": "2026-12-31T13:19:10Z",
+    "e84ec0dc1751090a5b2a": "2026-12-31T13:19:10Z",
+    "514535b6d798f2303cb9": "2026-12-31T13:19:36Z",
+    "ccb047850a504a048031": "2026-12-31T13:19:36Z",
+    "b1557c61dbc44f6c81a3": "2026-12-31T13:19:36Z",
+    "092f1c85a98b9ceb3a43": "2026-12-31T13:20:37Z",
+    "28ea3fd5d7a50da56ea4": "2026-12-31T13:21:03Z",
+    "7c0f1261ee2f5cd7d1fc": "2026-12-31T13:21:03Z",
+    "ac2a9822010438640aed": "2026-12-31T13:21:03Z",
+    "09b7de0e63f89630dfb4": "2026-12-31T13:21:34Z",
+    "0ba3ea6faae92a5bf0cd": "2026-12-31T13:21:34Z",
+    "a7c67c56652f07c79570": "2026-12-31T13:21:34Z",
+    "c848503b10bdd2631966": "2026-12-31T13:22:10Z",
+    "99e8387f068cfb50466d": "2026-12-31T13:22:41Z",
+    "b9d87b9d1be0069e5c27": "2026-12-31T13:22:41Z",
+    "3c334564e1c07753a9fd": "2026-12-31T13:22:41Z",
+    "e17a87738797907814ba": "2026-12-31T13:23:10Z",
+    "24c73eb356306688718c": "2026-12-31T13:23:10Z",
+    "22f4e8d55494424a6659": "2026-12-31T13:23:10Z",
+    "830901f3e9c5722c313d": "2026-12-31T13:24:17Z",
+    "b10c1b11c4932c48e4bf": "2026-12-31T13:25:02Z",
+    "e66f8c603f5458842ecb": "2026-12-31T13:25:02Z",
+    "ae71d4e3404ecbf17c3f": "2026-12-31T13:25:02Z",
+    "da8836062ee1a936c659": "2026-12-31T13:26:02Z",
+    "62c9cec16daaf77d546d": "2026-12-31T13:26:02Z",
+    "3615d6480309eeb0d44d": "2026-12-31T13:26:02Z",
+    "581d51ad54e0970d3ec6": "2026-12-31T13:27:10Z",
+    "699c434b4698ad94d97d": "2026-12-31T13:28:06Z",
+    "c2ff6c57e2c196af4099": "2026-12-31T13:28:06Z",
+    "262ef7bc4f3efb40ce8c": "2026-12-31T13:28:06Z",
+    "eb49619e47c7fc0e2900": "2026-12-31T13:28:38Z",
+    "f93de06d89bb29b1f484": "2026-12-31T13:28:38Z",
+    "32a3b94f8a6aa3bebc8c": "2026-12-31T13:28:38Z",
+    "7de50281e05b9284a09f": "2026-12-31T13:29:05Z",
+    "68cc027189f57dc7300e": "2026-12-31T13:29:40Z",
+    "bf1237925b6b284a4045": "2026-12-31T13:29:40Z",
+    "4c817e5cb7b91dfc5c50": "2026-12-31T13:29:40Z",
+    "d69eb69582c89ad7e01f": "2026-12-31T13:29:54Z",
+    "153ba811e42139f688d3": "2026-12-31T13:30:28Z",
+    "0f86e35941d5c58f7cc3": "2026-12-31T13:30:59Z",
+    "075f14a54bed478b371d": "2026-12-31T13:31:30Z",
     "01bd5eff81f633282646": "2026-12-22T04:03:48Z",
     "258e9a4b5ac0bacf8705": "2026-12-22T04:05:50Z",
     "2ff7494b6eff105054e1": "2026-12-22T04:06:29Z",
@@ -1175,7 +1217,6 @@
     "f7bfc427dafeb9c0fc6d": "2026-12-30T18:50:34Z",
     "8a5d101eb8955948f6d4": "2026-12-30T18:51:04Z",
     "66eb6a8836c25888b086": "2026-12-30T18:51:04Z",
-    "514535b6d798f2303cb9": "2026-12-30T18:51:04Z",
     "5076da77047a5ab22c6c": "2026-12-30T18:51:59Z",
     "d35a6611342a851250cd": "2026-12-30T18:52:24Z",
     "1d71c2561fb602de3d34": "2026-12-30T18:52:24Z",
@@ -1205,7 +1246,6 @@
     "e6a277a30cb68283e154": "2026-12-31T00:11:18Z",
     "32ff7331be4bdb9db82d": "2026-12-31T00:11:18Z",
     "c3898ad1eac3d8c92fd7": "2026-12-31T00:11:36Z",
-    "24c73eb356306688718c": "2026-12-31T00:11:36Z",
     "d8b4362f83b31d8d79ec": "2026-12-31T00:11:36Z",
     "53e9b2bd6d07771ef938": "2026-12-31T00:12:09Z",
     "8dfc9a1a1d12dc0e2e5a": "2026-12-31T00:12:50Z",
@@ -1225,7 +1265,41 @@
     "1710d51597ec822b0a72": "2026-12-31T00:19:26Z",
     "7295b8e8258c570402ac": "2026-12-31T00:19:56Z",
     "cedaeecd968dc979759a": "2026-12-31T00:20:25Z",
-    "d4d3ac4d04b332d361a9": "2026-12-31T00:21:03Z"
+    "d4d3ac4d04b332d361a9": "2026-12-31T00:21:03Z",
+    "05846e06bd3c149949ab": "2026-12-31T15:15:01Z",
+    "1292b2bee972fe7704ea": "2026-12-31T15:15:01Z",
+    "5c486327974ddb3f474d": "2026-12-31T15:15:01Z",
+    "e7f72603c8a40a1b3fd8": "2026-12-31T15:15:24Z",
+    "7a7747eb25743d7319f4": "2026-12-31T15:15:24Z",
+    "cce9b57f5d3531014d16": "2026-12-31T15:15:24Z",
+    "176eaf9640a8e8187d03": "2026-12-31T15:16:13Z",
+    "1897c38d73bb028c5ab9": "2026-12-31T15:16:30Z",
+    "989af412ca0e3e3aebdb": "2026-12-31T15:16:30Z",
+    "1e7354de0444e921d9e6": "2026-12-31T15:16:30Z",
+    "184971c6c3554cea4b63": "2026-12-31T15:16:48Z",
+    "7000b6de1f1ed64c95db": "2026-12-31T15:16:48Z",
+    "893fb0b96e94a8387175": "2026-12-31T15:16:48Z",
+    "656690eaf7a9e35a2063": "2026-12-31T15:17:30Z",
+    "bab9c9e311ebe55b0e6e": "2026-12-31T15:17:48Z",
+    "c50fbdf88bd913e2a73f": "2026-12-31T15:17:48Z",
+    "efeb779eed1f62535e42": "2026-12-31T15:17:48Z",
+    "1f1cfea15a9ef763f9e5": "2026-12-31T15:18:15Z",
+    "4590b330945c8985a99c": "2026-12-31T15:18:15Z",
+    "c6e72ee2e3b9aeb15036": "2026-12-31T15:18:15Z",
+    "ed80b73b7ed6cb56761c": "2026-12-31T15:18:34Z",
+    "1abcdcb2764df5f3342f": "2026-12-31T15:18:52Z",
+    "79060abe1fa7da961abb": "2026-12-31T15:18:52Z",
+    "ec98847c378e1f239d80": "2026-12-31T15:18:52Z",
+    "ab5b0223ad2693aa8cac": "2026-12-31T15:19:30Z",
+    "37d5f0efc717720baeb6": "2026-12-31T15:20:05Z",
+    "b2191a4b67add9e237d3": "2026-12-31T15:20:57Z",
+    "55f4d264497c58c51bd2": "2026-12-31T15:21:19Z",
+    "40ae911e36d3ec5c6d65": "2026-12-31T15:21:45Z",
+    "e424043875735754de4b": "2026-12-31T15:22:05Z",
+    "919cbcb695bce6de1f2c": "2026-12-31T15:22:29Z",
+    "2bdcdb50d840ea45f351": "2026-12-31T15:22:49Z",
+    "75eeec6daac3ea96b213": "2026-12-31T15:23:15Z",
+    "9afdabb079a9d69d3ccf": "2026-12-31T15:23:37Z"
   },
   "sources": {
     "twitch-clip:AmazingSarcasticRingFailFish-YzaaSmpMBfI_77q2": {
@@ -1323,22 +1397,6 @@
       "parent_offset": 17392.0,
       "recording": false,
       "recorded": "2026-12-13T08:38:22Z"
-    },
-    "twitch-clip:ConsiderateSpinelessBisonArgieB8--iBc-WSStPJXbVXf": {
-      "key": "twitch-clip:ConsiderateSpinelessBisonArgieB8--iBc-WSStPJXbVXf",
-      "url": "https://clips.twitch.tv/ConsiderateSpinelessBisonArgieB8--iBc-WSStPJXbVXf",
-      "platform": "twitch-clip",
-      "title": "mom, no!",
-      "creator": "nyanners",
-      "duration": 60.0,
-      "views": 356,
-      "published": "2026-12-10T02:11:02Z",
-      "rights": "unspecified",
-      "anchors": [],
-      "parent": "twitch-vod:2954207908",
-      "parent_offset": 11722.0,
-      "recording": false,
-      "recorded": "2026-12-10T02:10:37Z"
     },
     "twitch-clip:CovertSaltyRuffNerfBlueBlaster-tjc8HPVxtPwr9X0g": {
       "key": "twitch-clip:CovertSaltyRuffNerfBlueBlaster-tjc8HPVxtPwr9X0g",
@@ -1595,25 +1653,6 @@
       "parent_offset": 6213.0,
       "recording": false,
       "recorded": "2026-12-11T21:45:06Z"
-    },
-    "twitch-vod:2954360167": {
-      "key": "twitch-vod:2954360167",
-      "url": "https://www.twitch.tv/videos/2954360167",
-      "platform": "twitch-vod",
-      "title": "GTA VI: Weird Events, MONOMOON",
-      "creator": "Vinesauce",
-      "duration": 17476.0,
-      "views": 50249,
-      "published": "2026-12-10T01:54:06Z",
-      "rights": "unspecified",
-      "anchors": [
-        8586.0,
-        11128.0
-      ],
-      "parent": "",
-      "parent_offset": null,
-      "recording": false,
-      "recorded": ""
     },
     "twitch-vod:2954892812": {
       "key": "twitch-vod:2954892812",
@@ -2822,6 +2861,42 @@
       "parent_offset": null,
       "recording": false,
       "recorded": ""
+    },
+    "twitch-vod:2973363408": {
+      "key": "twitch-vod:2973363408",
+      "url": "https://www.twitch.tv/videos/2973363408",
+      "platform": "twitch-vod",
+      "title": "GTAVI w/Sabaku #24 [PS5PRO] CAPITOLO 3",
+      "creator": "Sabaku_no_Sutoriimaa",
+      "duration": 12245.0,
+      "views": 23041,
+      "published": "2026-12-30T19:32:01Z",
+      "rights": "unspecified",
+      "anchors": [
+        6142.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
+    },
+    "twitch-vod:2973528811": {
+      "key": "twitch-vod:2973528811",
+      "url": "https://www.twitch.tv/videos/2973528811",
+      "platform": "twitch-vod",
+      "title": "IM BACK?!📡🌴 // !byr",
+      "creator": "julien",
+      "duration": 12567.0,
+      "views": 18865,
+      "published": "2026-12-30T22:44:31Z",
+      "rights": "unspecified",
+      "anchors": [
+        2619.0
+      ],
+      "parent": "",
+      "parent_offset": null,
+      "recording": false,
+      "recorded": ""
     }
   },
   "moments": [
@@ -3265,40 +3340,6 @@
       ]
     },
     {
-      "id": "e653c0a56e2d4718c2c4",
-      "span": {
-        "source": "twitch-vod:2954360167",
-        "start": 8566.5,
-        "end": 8578.5
-      },
-      "theme": "comedy",
-      "hook": "Streamer watches character approach the fridge as Jason stands nearby in underwear.",
-      "setup": "The player opens the refrigerator to browse drink options while Jason climbs directly onto the open fridge shelf.",
-      "payoff": "Jason straddles the open fridge shelf with his legs up as the streamer laughs loudly.",
-      "evidence": "Jason steps onto the open refrigerator door and shelf while the streamer bursts into laughter.",
-      "score": 86.75,
-      "fingerprint": "cdedfd70cac9c8c2.dac31d0aca53d7e3.9c181d222232ebe3",
-      "gta_vi_evidence": "Onscreen prompt 'FRIDGE' appears alongside inventory items like 'LOGGER BEER' and 'BLITZ BERRY SMOOTHIE' during gameplay featuring protagonist models.",
-      "alternate_cuts": [
-        {
-          "span": {
-            "source": "twitch-vod:2954360167",
-            "start": 8568.0,
-            "end": 8578.5
-          },
-          "theme": "comedy",
-          "hook": "Inventory selection opens inside the kitchen fridge.",
-          "setup": "The player inspects drink choices while Jason positions himself near the refrigerator door.",
-          "payoff": "Jason climbs onto the open fridge shelf, triggering loud laughter from the streamer.",
-          "evidence": "Jason mounts the refrigerator door shelf and the streamer reacts with laughter.",
-          "score": 82.75,
-          "fingerprint": "cdedfd70cac9c8c2.dac31d0aca53d7e3.9c181d222232ebe3",
-          "gta_vi_evidence": "UI elements show 'FRIDGE' interaction and branded beverage options like 'SPRUNK FUEL SODA'.",
-          "alternate_cuts": []
-        }
-      ]
-    },
-    {
       "id": "3064534310b15c94bb16",
       "span": {
         "source": "twitch-vod:2969861111",
@@ -3605,23 +3646,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "9685556a8d01dba60955",
-      "span": {
-        "source": "twitch-vod:2954360167",
-        "start": 8531.0,
-        "end": 8543.0
-      },
-      "theme": "mission",
-      "hook": "Lucia waking up and immediately heading to the closet.",
-      "setup": "Lucia browses through her wardrobe options to change outfits.",
-      "payoff": "Lucia selects and puts on the Bargain World Ensemble.",
-      "evidence": "Lucia changes from her initial tank top into different outfits from her wardrobe menu.",
-      "score": 85.17,
-      "fingerprint": "64541c4cc4504848.641c0cdeda4a4868.8e4e4e4ece064cd0",
-      "gta_vi_evidence": "Wardrobe menu UI showing items like Net Bodysuit & Mini Skirt and Bargain World Ensemble.",
-      "alternate_cuts": []
-    },
-    {
       "id": "5d4a397eb3bd9f43f1f5",
       "span": {
         "source": "twitch-vod:2972834113",
@@ -3737,6 +3761,23 @@
       "score": 84.17,
       "fingerprint": "15d0c7bd5d5c3c14.df86164ec6c20626.de86164ec6c20627",
       "gta_vi_evidence": "Grand Theft Auto VI map UI featuring protagonists Jason and Lucia and unique mission details.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "34992d6b803913f2c4b4",
+      "span": {
+        "source": "twitch-vod:2973528811",
+        "start": 2566.0,
+        "end": 2576.5
+      },
+      "theme": "stunt",
+      "hook": "Lucia lines up a risky rooftop jump while talking about a blimp.",
+      "setup": "Lucia stands on the edge of a high-rise rooftop and says 'Aim for the bushes'.",
+      "payoff": "Lucia jumps off the roof, misses the intended bushes, crashes onto the ground, and gets WASTED.",
+      "evidence": "Lucia falls from the rooftop, impacts the ground, and the WASTED screen appears in red text.",
+      "score": 84.0,
+      "fingerprint": "104ec799a666e6b0.3bbbd999cbeee5f7.00c0c28280d38901",
+      "gta_vi_evidence": "Character model matches Lucia and the UI and WASTED death screen match the Grand Theft Auto series.",
       "alternate_cuts": []
     },
     {
@@ -4165,56 +4206,6 @@
       "alternate_cuts": []
     },
     {
-      "id": "71b6ff338920c6f8b020",
-      "span": {
-        "source": "twitch-clip:ConsiderateSpinelessBisonArgieB8--iBc-WSStPJXbVXf",
-        "start": 12.0,
-        "end": 22.0
-      },
-      "theme": "party",
-      "hook": "Dancer kneels near audience members interacting closely.",
-      "setup": "The dancer approaches patrons sitting near the front of the stage.",
-      "payoff": "Patrons enthusiastically reach out and touch the performer as he interacts with the crowd.",
-      "evidence": "The character kneels by the stage edge and interacts with audience members who touch his hands and clothes.",
-      "score": 83.25,
-      "fingerprint": "5d7c7a39d959b171.18181c0c01d99999.05073735353161a1",
-      "gta_vi_evidence": "The distinct character models, lighting, and crowded club environment are characteristic of Grand Theft Auto VI.",
-      "alternate_cuts": [
-        {
-          "span": {
-            "source": "twitch-clip:ConsiderateSpinelessBisonArgieB8--iBc-WSStPJXbVXf",
-            "start": 22.0,
-            "end": 32.0
-          },
-          "theme": "party",
-          "hook": "Energetic dance routine with neon backdrop and cheering fans.",
-          "setup": "The performer continues his dance routine under colored stage lights.",
-          "payoff": "The camera captures dynamic angles of the dance and the lively club atmosphere.",
-          "evidence": "The character performs varied dance moves on stage while the crowd cheers and films with phones.",
-          "score": 82.0,
-          "fingerprint": "5d7c7a39d959b171.18181c0c01d99999.05073735353161a1",
-          "gta_vi_evidence": "The high-fidelity graphics, club interior, and crowd reactions match authentic Grand Theft Auto VI material.",
-          "alternate_cuts": []
-        },
-        {
-          "span": {
-            "source": "twitch-clip:ConsiderateSpinelessBisonArgieB8--iBc-WSStPJXbVXf",
-            "start": 1.0,
-            "end": 12.0
-          },
-          "theme": "party",
-          "hook": "Stripped down character dancing on stage as money flies.",
-          "setup": "A male character dances on a club stage under neon lights.",
-          "payoff": "The camera pushes in on the dancer while money drops around the energetic crowd.",
-          "evidence": "A muscular character dances on stage at a club called LADIES NIGHT while currency is thrown into the air.",
-          "score": 82.0,
-          "fingerprint": "5d7c7a39d959b171.18181c0c01d99999.05073735353161a1",
-          "gta_vi_evidence": "The nightclub setting with the neon sign Make It Rain and detailed character models matches Grand Theft Auto VI footage.",
-          "alternate_cuts": []
-        }
-      ]
-    },
-    {
       "id": "08965cb59151020f7685",
       "span": {
         "source": "twitch-clip:TacitCogentLEDAMPTropPunch-QGkdgP-5Bm2u7eDw",
@@ -4229,6 +4220,23 @@
       "score": 83.0,
       "fingerprint": "f1f0f8f8323371e2.e0e0e05b72fcedee.fdbfb7fdfaf1fdca",
       "gta_vi_evidence": "Map and menu UI at the top displays 'JASON & LUCIA' and character switching icons are visible throughout.",
+      "alternate_cuts": []
+    },
+    {
+      "id": "331269c5769f071b4b25",
+      "span": {
+        "source": "twitch-vod:2973363408",
+        "start": 6215.0,
+        "end": 6236.75
+      },
+      "theme": "discovery",
+      "hook": "The player runs past Crimson Palms Condominiums toward an entrance.",
+      "setup": "The player navigates around the building exterior and finds the door marked with a warning sign.",
+      "payoff": "The player opens the door, steps inside into darkness, and stops to look around.",
+      "evidence": "The character approaches the building entrance, enters the doorway, and looks into the dark interior.",
+      "score": 83.0,
+      "fingerprint": "f0f85426a7666563.9d1d142667677367.f8b8dd4c686f27e7",
+      "gta_vi_evidence": "The exterior features Crimson Palms Condominiums signage with detailed environment textures.",
       "alternate_cuts": []
     },
     {
@@ -4737,23 +4745,6 @@
       "score": 79.0,
       "fingerprint": "1fd7b70d6fe6c4c0.80c0881c73c34644.c0c969894d444cf0",
       "gta_vi_evidence": "Lucia and Jason character models in a Vice City waterfront setting.",
-      "alternate_cuts": []
-    },
-    {
-      "id": "58e028f82314d2c424cb",
-      "span": {
-        "source": "twitch-vod:2954360167",
-        "start": 8644.5,
-        "end": 8662.0
-      },
-      "theme": "driving",
-      "hook": "Lucia and Jason appear on a Vice City street at sunrise.",
-      "setup": "The characters walk down the sidewalk together and approach a parked green sports car.",
-      "payoff": "Lucia enters the green sports car and drives away onto the street.",
-      "evidence": "Characters walk on a city sidewalk and drive off in a green car.",
-      "score": 78.83,
-      "fingerprint": "e8e6eece3c3ef1e1.3030352fad3ffbd8.c1c842921c32ccc9",
-      "gta_vi_evidence": "The minimap in the bottom corner and the character models of Jason and Lucia match confirmed GTA VI leaked footage.",
       "alternate_cuts": []
     },
     {
